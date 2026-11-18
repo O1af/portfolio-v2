@@ -2,19 +2,19 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://olafdsouza.com/</loc>
-    <lastmod>2026-11-09</lastmod>
+    <lastmod>2026-11-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://olafdsouza.com/blog</loc>
-    <lastmod>2026-11-09</lastmod>
+    <lastmod>2026-11-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://olafdsouza.com/connections</loc>
-    <lastmod>2026-11-09</lastmod>
+    <lastmod>2026-11-18</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -56,13 +56,13 @@
   </url>
   <url>
     <loc>https://olafdsouza.com/food</loc>
-    <lastmod>2026-10-28</lastmod>
+    <lastmod>2026-11-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://olafdsouza.com/food/new-york</loc>
-    <lastmod>2026-10-28</lastmod>
+    <lastmod>2026-11-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -74,7 +74,7 @@
   </url>
   <url>
     <loc>https://olafdsouza.com/food/south-bay</loc>
-    <lastmod>2026-10-02</lastmod>
+    <lastmod>2026-11-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -86,7 +86,7 @@
   </url>
   <url>
     <loc>https://olafdsouza.com/food/san-francisco</loc>
-    <lastmod>2026-10-02</lastmod>
+    <lastmod>2026-11-07</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -104,37 +104,37 @@
   </url>
   <url>
     <loc>https://olafdsouza.com/food/how-i-rate</loc>
-    <lastmod>2026-10-28</lastmod>
+    <lastmod>2026-11-18</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://olafdsouza.com/food/elsewhere</loc>
-    <lastmod>2026-10-08</lastmod>
+    <lastmod>2026-11-18</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://olafdsouza.com/food/new-york/restaurants</loc>
-    <lastmod>2026-10-28</lastmod>
+    <lastmod>2026-11-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://olafdsouza.com/food/new-york/coffee</loc>
-    <lastmod>2026-10-26</lastmod>
+    <lastmod>2026-11-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://olafdsouza.com/food/new-york/dessert</loc>
-    <lastmod>2026-10-26</lastmod>
+    <lastmod>2026-11-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://olafdsouza.com/food/new-york/bakeries</loc>
-    <lastmod>2026-10-28</lastmod>
+    <lastmod>2026-11-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -164,13 +164,13 @@
   </url>
   <url>
     <loc>https://olafdsouza.com/food/south-bay/restaurants</loc>
-    <lastmod>2026-09-20</lastmod>
+    <lastmod>2026-11-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://olafdsouza.com/food/south-bay/coffee</loc>
-    <lastmod>2026-10-02</lastmod>
+    <lastmod>2026-11-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -200,19 +200,19 @@
   </url>
   <url>
     <loc>https://olafdsouza.com/food/san-francisco/restaurants</loc>
-    <lastmod>2026-09-20</lastmod>
+    <lastmod>2026-11-07</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://olafdsouza.com/food/san-francisco/coffee</loc>
-    <lastmod>2026-09-20</lastmod>
+    <lastmod>2026-11-07</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://olafdsouza.com/food/san-francisco/dessert</loc>
-    <lastmod>2026-08-30</lastmod>
+    <lastmod>2026-11-07</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -248,7 +248,7 @@
   </url>
   <url>
     <loc>https://olafdsouza.com/food/new-york/long-island-city-restaurants</loc>
-    <lastmod>2026-10-28</lastmod>
+    <lastmod>2026-11-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -279,6 +279,12 @@
   <url>
     <loc>https://olafdsouza.com/food/south-bay/san-jose-restaurants</loc>
     <lastmod>2026-09-20</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://olafdsouza.com/food/south-bay/santa-clara-restaurants</loc>
+    <lastmod>2026-11-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -369,19 +375,19 @@
     <image:image><image:loc>https://img.olafdsouza.com/food/8a0fbc5e7a7125c0-1200.webp</image:loc></image:image>
   </url>
   <url>
-    <loc>https://olafdsouza.com/food/place/the-scoop-n-scootery</loc>
-    <lastmod>2025-11-10</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-    <image:image><image:loc>https://img.olafdsouza.com/food/b3a5a27c564422e8-1200.webp</image:loc></image:image>
-  </url>
-  <url>
     <loc>https://olafdsouza.com/food/place/bonci-pizzeria</loc>
     <lastmod>2025-03-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <image:image><image:loc>https://img.olafdsouza.com/food/d9ca7386574c775e-1200.webp</image:loc></image:image>
     <image:image><image:loc>https://img.olafdsouza.com/food/1089e975cd3f9ebc-1200.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://olafdsouza.com/food/place/the-scoop-n-scootery</loc>
+    <lastmod>2025-11-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <image:image><image:loc>https://img.olafdsouza.com/food/b3a5a27c564422e8-1200.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://olafdsouza.com/food/place/la-taqueria</loc>
@@ -409,6 +415,13 @@
     <image:image><image:loc>https://img.olafdsouza.com/food/d9f05d9567f11e8a-1200.webp</image:loc></image:image>
   </url>
   <url>
+    <loc>https://olafdsouza.com/food/place/787-coffee-rose-hill</loc>
+    <lastmod>2025-07-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <image:image><image:loc>https://img.olafdsouza.com/food/d5a7ea2c968b409c-1200.webp</image:loc></image:image>
+  </url>
+  <url>
     <loc>https://olafdsouza.com/food/place/indigo-cow</loc>
     <lastmod>2026-10-07</lastmod>
     <changefreq>monthly</changefreq>
@@ -424,11 +437,11 @@
     <image:image><image:loc>https://img.olafdsouza.com/food/c15dd6b62db43f6e-1200.webp</image:loc></image:image>
   </url>
   <url>
-    <loc>https://olafdsouza.com/food/place/787-coffee-rose-hill</loc>
-    <lastmod>2025-07-11</lastmod>
+    <loc>https://olafdsouza.com/food/place/tacos-mi-reynita</loc>
+    <lastmod>2025-08-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
-    <image:image><image:loc>https://img.olafdsouza.com/food/d5a7ea2c968b409c-1200.webp</image:loc></image:image>
+    <image:image><image:loc>https://img.olafdsouza.com/food/d3f5607f998b50a1-1200.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://olafdsouza.com/food/place/arsicault-bakery</loc>
@@ -437,13 +450,6 @@
     <priority>0.6</priority>
     <image:image><image:loc>https://img.olafdsouza.com/food/d9527fef2f383714-1200.webp</image:loc></image:image>
     <image:image><image:loc>https://img.olafdsouza.com/food/7483c5828ff13c2a-1200.webp</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://olafdsouza.com/food/place/tacos-mi-reynita</loc>
-    <lastmod>2025-08-17</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-    <image:image><image:loc>https://img.olafdsouza.com/food/d3f5607f998b50a1-1200.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://olafdsouza.com/food/place/bloom-bagels</loc>
@@ -469,6 +475,13 @@
     <image:image><image:loc>https://img.olafdsouza.com/food/b40a3e9a38ae0fb2-1200.webp</image:loc></image:image>
   </url>
   <url>
+    <loc>https://olafdsouza.com/food/place/caffe-paradiso</loc>
+    <lastmod>2026-10-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <image:image><image:loc>https://img.olafdsouza.com/food/9a0d1a5002f1e751-1200.webp</image:loc></image:image>
+  </url>
+  <url>
     <loc>https://olafdsouza.com/food/place/high-five-ramen</loc>
     <lastmod>2026-03-28</lastmod>
     <changefreq>monthly</changefreq>
@@ -476,13 +489,6 @@
     <image:image><image:loc>https://img.olafdsouza.com/food/a10b2048e9bf2ea5-1200.webp</image:loc></image:image>
     <image:image><image:loc>https://img.olafdsouza.com/food/811f51e21c3b69be-1200.webp</image:loc></image:image>
     <image:image><image:loc>https://img.olafdsouza.com/food/cfa23a5ccf6a6004-1200.webp</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://olafdsouza.com/food/place/caffe-paradiso</loc>
-    <lastmod>2026-10-02</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-    <image:image><image:loc>https://img.olafdsouza.com/food/9a0d1a5002f1e751-1200.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://olafdsouza.com/food/place/mylapore-south-indian-vegetarian</loc>
@@ -500,13 +506,6 @@
     <image:image><image:loc>https://img.olafdsouza.com/food/db2728c8e2ad573d-1200.webp</image:loc></image:image>
   </url>
   <url>
-    <loc>https://olafdsouza.com/food/place/starbucks-reserve-roastery-chicago</loc>
-    <lastmod>2026-10-02</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-    <image:image><image:loc>https://img.olafdsouza.com/food/3a115a9ec80d3ac7-1200.webp</image:loc></image:image>
-  </url>
-  <url>
     <loc>https://olafdsouza.com/food/place/soothr</loc>
     <lastmod>2025-09-29</lastmod>
     <changefreq>monthly</changefreq>
@@ -514,18 +513,17 @@
     <image:image><image:loc>https://img.olafdsouza.com/food/7727762603578620-1200.webp</image:loc></image:image>
   </url>
   <url>
+    <loc>https://olafdsouza.com/food/place/starbucks-reserve-roastery-chicago</loc>
+    <lastmod>2026-10-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <image:image><image:loc>https://img.olafdsouza.com/food/3a115a9ec80d3ac7-1200.webp</image:loc></image:image>
+  </url>
+  <url>
     <loc>https://olafdsouza.com/food/place/frita-batidos-ann-arbor</loc>
     <lastmod>2023-11-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://olafdsouza.com/food/place/popup-bagels-boston</loc>
-    <lastmod>2025-05-16</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-    <image:image><image:loc>https://img.olafdsouza.com/food/cf83fa575e75cfc6-1200.webp</image:loc></image:image>
-    <image:image><image:loc>https://img.olafdsouza.com/food/7c9e10d8414ec233-1200.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://olafdsouza.com/food/place/the-electric-coffee-co</loc>
@@ -535,11 +533,26 @@
     <image:image><image:loc>https://img.olafdsouza.com/food/ac1508a2978b7d23-1200.webp</image:loc></image:image>
   </url>
   <url>
+    <loc>https://olafdsouza.com/food/place/world-famous-hotboys-chicken</loc>
+    <lastmod>2026-11-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <image:image><image:loc>https://img.olafdsouza.com/food/e33e452f1d422227-1200.webp</image:loc></image:image>
+  </url>
+  <url>
     <loc>https://olafdsouza.com/food/place/l-appartement-4f-brooklyn-heights</loc>
     <lastmod>2026-09-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <image:image><image:loc>https://img.olafdsouza.com/food/faebf333988d1456-1200.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://olafdsouza.com/food/place/popup-bagels-boston</loc>
+    <lastmod>2025-05-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <image:image><image:loc>https://img.olafdsouza.com/food/cf83fa575e75cfc6-1200.webp</image:loc></image:image>
+    <image:image><image:loc>https://img.olafdsouza.com/food/7c9e10d8414ec233-1200.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://olafdsouza.com/food/place/common-meadows-creamery</loc>
@@ -573,6 +586,13 @@
     <image:image><image:loc>https://img.olafdsouza.com/food/39342dcf868235a5-1200.webp</image:loc></image:image>
   </url>
   <url>
+    <loc>https://olafdsouza.com/food/place/toby-s-estate-coffee</loc>
+    <lastmod>2026-10-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <image:image><image:loc>https://img.olafdsouza.com/food/61e36329c201237f-1200.webp</image:loc></image:image>
+  </url>
+  <url>
     <loc>https://olafdsouza.com/food/place/din-tai-fung</loc>
     <lastmod>2025-06-30</lastmod>
     <changefreq>monthly</changefreq>
@@ -592,11 +612,13 @@
     <image:image><image:loc>https://img.olafdsouza.com/food/3ea03372d4272f58-1200.webp</image:loc></image:image>
   </url>
   <url>
-    <loc>https://olafdsouza.com/food/place/toby-s-estate-coffee</loc>
-    <lastmod>2026-10-02</lastmod>
+    <loc>https://olafdsouza.com/food/place/double-chicken-please</loc>
+    <lastmod>2026-10-31</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
-    <image:image><image:loc>https://img.olafdsouza.com/food/61e36329c201237f-1200.webp</image:loc></image:image>
+    <image:image><image:loc>https://img.olafdsouza.com/food/80ed11c74bb3a106-1200.webp</image:loc></image:image>
+    <image:image><image:loc>https://img.olafdsouza.com/food/e7b304c341b880ff-1200.webp</image:loc></image:image>
+    <image:image><image:loc>https://img.olafdsouza.com/food/502194cd10b80a76-1200.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://olafdsouza.com/food/place/heytea-herald-square</loc>
@@ -606,26 +628,19 @@
     <image:image><image:loc>https://img.olafdsouza.com/food/952aa124b646ddee-1200.webp</image:loc></image:image>
   </url>
   <url>
-    <loc>https://olafdsouza.com/food/place/liberty-bagels-midtown</loc>
-    <lastmod>2025-01-06</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-    <image:image><image:loc>https://img.olafdsouza.com/food/d1b77344b4c145cf-1200.webp</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://olafdsouza.com/food/place/babs-underground</loc>
-    <lastmod>2026-09-15</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-    <image:image><image:loc>https://img.olafdsouza.com/food/ab7d17b98cf44a2c-1200.webp</image:loc></image:image>
-    <image:image><image:loc>https://img.olafdsouza.com/food/4fe7e3b0eb71f923-1200.webp</image:loc></image:image>
-  </url>
-  <url>
     <loc>https://olafdsouza.com/food/place/la-dolce-vita-ann-arbor</loc>
     <lastmod>2025-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <image:image><image:loc>https://img.olafdsouza.com/food/16d3839e9a9ff5cc-1200.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://olafdsouza.com/food/place/satkar</loc>
+    <lastmod>2026-11-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <image:image><image:loc>https://img.olafdsouza.com/food/0b59d8842820ccd1-1200.webp</image:loc></image:image>
+    <image:image><image:loc>https://img.olafdsouza.com/food/b48d32ab88bbd7be-1200.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://olafdsouza.com/food/place/b-patisserie</loc>
@@ -637,11 +652,11 @@
     <image:image><image:loc>https://img.olafdsouza.com/food/090a5610e9461c18-1200.webp</image:loc></image:image>
   </url>
   <url>
-    <loc>https://olafdsouza.com/food/place/eat-it</loc>
-    <lastmod>2026-03-04</lastmod>
+    <loc>https://olafdsouza.com/food/place/liberty-bagels-midtown</loc>
+    <lastmod>2025-01-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
-    <image:image><image:loc>https://img.olafdsouza.com/food/07d2d0413600a80e-1200.webp</image:loc></image:image>
+    <image:image><image:loc>https://img.olafdsouza.com/food/d1b77344b4c145cf-1200.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://olafdsouza.com/food/place/primero-cafecito</loc>
@@ -653,11 +668,11 @@
     <image:image><image:loc>https://img.olafdsouza.com/food/e406de09da4786ea-1200.webp</image:loc></image:image>
   </url>
   <url>
-    <loc>https://olafdsouza.com/food/place/village-square-pizza-midtown</loc>
-    <lastmod>2025-01-06</lastmod>
+    <loc>https://olafdsouza.com/food/place/eat-it</loc>
+    <lastmod>2026-03-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
-    <image:image><image:loc>https://img.olafdsouza.com/food/e4df2df52c72ba8a-1200.webp</image:loc></image:image>
+    <image:image><image:loc>https://img.olafdsouza.com/food/07d2d0413600a80e-1200.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://olafdsouza.com/food/place/chromatic-coffee-co</loc>
@@ -674,11 +689,25 @@
     <image:image><image:loc>https://img.olafdsouza.com/food/f16bfa34ce6b29ab-1200.webp</image:loc></image:image>
   </url>
   <url>
+    <loc>https://olafdsouza.com/food/place/village-square-pizza-midtown</loc>
+    <lastmod>2025-01-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <image:image><image:loc>https://img.olafdsouza.com/food/e4df2df52c72ba8a-1200.webp</image:loc></image:image>
+  </url>
+  <url>
     <loc>https://olafdsouza.com/food/place/palmetto-superfoods-santana-row</loc>
     <lastmod>2025-08-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <image:image><image:loc>https://img.olafdsouza.com/food/d1b756333b344a53-1200.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://olafdsouza.com/food/place/ample-hills-creamery-astoria</loc>
+    <lastmod>2026-10-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <image:image><image:loc>https://img.olafdsouza.com/food/5b85777676fb32d8-1200.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://olafdsouza.com/food/place/l-industrie-pizzeria-west-village</loc>
@@ -689,11 +718,11 @@
     <image:image><image:loc>https://img.olafdsouza.com/food/d31a846e63fbf589-1200.webp</image:loc></image:image>
   </url>
   <url>
-    <loc>https://olafdsouza.com/food/place/ample-hills-creamery-astoria</loc>
-    <lastmod>2026-10-18</lastmod>
+    <loc>https://olafdsouza.com/food/place/radio-bakery</loc>
+    <lastmod>2026-09-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
-    <image:image><image:loc>https://img.olafdsouza.com/food/5b85777676fb32d8-1200.webp</image:loc></image:image>
+    <image:image><image:loc>https://img.olafdsouza.com/food/6e722c479c97b0ea-1200.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://olafdsouza.com/food/place/saranrom-thai</loc>
@@ -707,18 +736,18 @@
     <image:image><image:loc>https://img.olafdsouza.com/food/a14e387234e5908a-1200.webp</image:loc></image:image>
   </url>
   <url>
-    <loc>https://olafdsouza.com/food/place/radio-bakery</loc>
-    <lastmod>2026-09-15</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-    <image:image><image:loc>https://img.olafdsouza.com/food/6e722c479c97b0ea-1200.webp</image:loc></image:image>
-  </url>
-  <url>
     <loc>https://olafdsouza.com/food/place/cello-s-pizzeria</loc>
     <lastmod>2026-06-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <image:image><image:loc>https://img.olafdsouza.com/food/4d255c76418c098d-1200.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://olafdsouza.com/food/place/molly-tea-manhattan-chinatown</loc>
+    <lastmod>2025-11-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <image:image><image:loc>https://img.olafdsouza.com/food/3deeacf083aa3959-1200.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://olafdsouza.com/food/place/na-rath-thai</loc>
@@ -729,20 +758,6 @@
     <image:image><image:loc>https://img.olafdsouza.com/food/ca9c306d6c24c674-1200.webp</image:loc></image:image>
     <image:image><image:loc>https://img.olafdsouza.com/food/f40affaf66b9dd8d-1200.webp</image:loc></image:image>
     <image:image><image:loc>https://img.olafdsouza.com/food/2b2c02b4e8bfafdc-1200.webp</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://olafdsouza.com/food/place/molly-tea-manhattan-chinatown</loc>
-    <lastmod>2025-11-26</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-    <image:image><image:loc>https://img.olafdsouza.com/food/3deeacf083aa3959-1200.webp</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://olafdsouza.com/food/place/bengaluru-thindi-garage-btg</loc>
-    <lastmod>2026-09-07</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-    <image:image><image:loc>https://img.olafdsouza.com/food/025c8a66e2d709be-1200.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://olafdsouza.com/food/place/j-p-licks</loc>
@@ -761,6 +776,20 @@
     <image:image><image:loc>https://img.olafdsouza.com/food/8963230583edb5ca-1200.webp</image:loc></image:image>
   </url>
   <url>
+    <loc>https://olafdsouza.com/food/place/bengaluru-thindi-garage-btg</loc>
+    <lastmod>2026-09-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <image:image><image:loc>https://img.olafdsouza.com/food/025c8a66e2d709be-1200.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://olafdsouza.com/food/place/mama-s-boy</loc>
+    <lastmod>2026-11-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <image:image><image:loc>https://img.olafdsouza.com/food/68c2e82ce8a785e8-1200.webp</image:loc></image:image>
+  </url>
+  <url>
     <loc>https://olafdsouza.com/food/place/khao-tiew</loc>
     <lastmod>2026-09-20</lastmod>
     <changefreq>monthly</changefreq>
@@ -769,6 +798,28 @@
     <image:image><image:loc>https://img.olafdsouza.com/food/7bff3e0c88e92ccc-1200.webp</image:loc></image:image>
     <image:image><image:loc>https://img.olafdsouza.com/food/06e9b9a4332f9319-1200.webp</image:loc></image:image>
     <image:image><image:loc>https://img.olafdsouza.com/food/fb7c87b3964ae244-1200.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://olafdsouza.com/food/place/easy-breezy-frozen-yogurt-los-gatos</loc>
+    <lastmod>2025-08-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <image:image><image:loc>https://img.olafdsouza.com/food/1c138dd88806b780-1200.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://olafdsouza.com/food/place/mei-lai-wah</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <image:image><image:loc>https://img.olafdsouza.com/food/79ef770500b33780-1200.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://olafdsouza.com/food/place/babs-underground</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <image:image><image:loc>https://img.olafdsouza.com/food/ab7d17b98cf44a2c-1200.webp</image:loc></image:image>
+    <image:image><image:loc>https://img.olafdsouza.com/food/4fe7e3b0eb71f923-1200.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://olafdsouza.com/food/place/brooklyn-curry-project</loc>
@@ -809,20 +860,6 @@
     <image:image><image:loc>https://img.olafdsouza.com/food/c76e00ef1e85d3bd-1200.webp</image:loc></image:image>
   </url>
   <url>
-    <loc>https://olafdsouza.com/food/place/easy-breezy-frozen-yogurt-los-gatos</loc>
-    <lastmod>2025-08-17</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-    <image:image><image:loc>https://img.olafdsouza.com/food/1c138dd88806b780-1200.webp</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://olafdsouza.com/food/place/mei-lai-wah</loc>
-    <lastmod>2026-09-15</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-    <image:image><image:loc>https://img.olafdsouza.com/food/79ef770500b33780-1200.webp</image:loc></image:image>
-  </url>
-  <url>
     <loc>https://olafdsouza.com/food/place/van-leeuwen-ice-cream</loc>
     <lastmod>2025-07-11</lastmod>
     <changefreq>monthly</changefreq>
@@ -838,6 +875,13 @@
     <image:image><image:loc>https://img.olafdsouza.com/food/c3177465fd9716d2-1200.webp</image:loc></image:image>
   </url>
   <url>
+    <loc>https://olafdsouza.com/food/place/kijitora-e14th</loc>
+    <lastmod>2026-06-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <image:image><image:loc>https://img.olafdsouza.com/food/e8ade40de1d8fb59-1200.webp</image:loc></image:image>
+  </url>
+  <url>
     <loc>https://olafdsouza.com/food/place/miny-s-mexican-restaurant</loc>
     <lastmod>2025-10-25</lastmod>
     <changefreq>monthly</changefreq>
@@ -845,11 +889,11 @@
     <image:image><image:loc>https://img.olafdsouza.com/food/1f8163b9c197ed32-1200.webp</image:loc></image:image>
   </url>
   <url>
-    <loc>https://olafdsouza.com/food/place/kijitora-e14th</loc>
-    <lastmod>2026-06-06</lastmod>
+    <loc>https://olafdsouza.com/food/place/matcha-cafe-maiko</loc>
+    <lastmod>2025-05-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
-    <image:image><image:loc>https://img.olafdsouza.com/food/e8ade40de1d8fb59-1200.webp</image:loc></image:image>
+    <image:image><image:loc>https://img.olafdsouza.com/food/fd786df7c46b02d7-1200.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://olafdsouza.com/food/place/papi-tacos-churros</loc>
@@ -858,21 +902,6 @@
     <priority>0.6</priority>
     <image:image><image:loc>https://img.olafdsouza.com/food/99a4ca2e2eac5be4-1200.webp</image:loc></image:image>
     <image:image><image:loc>https://img.olafdsouza.com/food/bfe7c3de874574f4-1200.webp</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://olafdsouza.com/food/place/tiny-tapp-cafe</loc>
-    <lastmod>2026-09-20</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-    <image:image><image:loc>https://img.olafdsouza.com/food/22e31fe425c0dba1-1200.webp</image:loc></image:image>
-    <image:image><image:loc>https://img.olafdsouza.com/food/aa60df9c7240f74b-1200.webp</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://olafdsouza.com/food/place/matcha-cafe-maiko</loc>
-    <lastmod>2025-05-26</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-    <image:image><image:loc>https://img.olafdsouza.com/food/fd786df7c46b02d7-1200.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://olafdsouza.com/food/place/popup-bagels-new-york</loc>
@@ -884,11 +913,48 @@
     <image:image><image:loc>https://img.olafdsouza.com/food/491e5eefb6555613-1200.webp</image:loc></image:image>
   </url>
   <url>
+    <loc>https://olafdsouza.com/food/place/ishq</loc>
+    <lastmod>2026-11-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <image:image><image:loc>https://img.olafdsouza.com/food/07dcb06a38702f99-1200.webp</image:loc></image:image>
+    <image:image><image:loc>https://img.olafdsouza.com/food/5519db65ff76147e-1200.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://olafdsouza.com/food/place/zen-yai-thai-restaurant</loc>
+    <lastmod>2026-11-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <image:image><image:loc>https://img.olafdsouza.com/food/92faa4500cd966f9-1200.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://olafdsouza.com/food/place/the-boro-cafe-bakery</loc>
+    <lastmod>2025-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <image:image><image:loc>https://img.olafdsouza.com/food/c0349b6fb91b6752-1200.webp</image:loc></image:image>
+    <image:image><image:loc>https://img.olafdsouza.com/food/0bd6909031d182bc-1200.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://olafdsouza.com/food/place/kith-treats-williamsburg</loc>
+    <lastmod>2026-03-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <image:image><image:loc>https://img.olafdsouza.com/food/7ea4e46f2eacc32a-1200.webp</image:loc></image:image>
+  </url>
+  <url>
     <loc>https://olafdsouza.com/food/place/los-tacos-no-1</loc>
     <lastmod>2025-01-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <image:image><image:loc>https://img.olafdsouza.com/food/1c1cf1a783dbeb2a-1200.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://olafdsouza.com/food/place/millie-s-coffee-co</loc>
+    <lastmod>2026-10-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <image:image><image:loc>https://img.olafdsouza.com/food/4c86ae30b8038316-1200.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://olafdsouza.com/food/place/luna-mexican-kitchen-the-pruneyard</loc>
@@ -899,12 +965,18 @@
     <image:image><image:loc>https://img.olafdsouza.com/food/833db951d3878c28-1200.webp</image:loc></image:image>
   </url>
   <url>
-    <loc>https://olafdsouza.com/food/place/the-boro-cafe-bakery</loc>
-    <lastmod>2025-12-16</lastmod>
+    <loc>https://olafdsouza.com/food/place/sunday-morning</loc>
+    <lastmod>2026-09-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
-    <image:image><image:loc>https://img.olafdsouza.com/food/c0349b6fb91b6752-1200.webp</image:loc></image:image>
-    <image:image><image:loc>https://img.olafdsouza.com/food/0bd6909031d182bc-1200.webp</image:loc></image:image>
+    <image:image><image:loc>https://img.olafdsouza.com/food/338fae5bd07db8ca-1200.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://olafdsouza.com/food/place/kith-treats</loc>
+    <lastmod>2026-10-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <image:image><image:loc>https://img.olafdsouza.com/food/641fed289ae54361-1200.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://olafdsouza.com/food/place/miss-kim</loc>
@@ -922,20 +994,6 @@
     <image:image><image:loc>https://img.olafdsouza.com/food/7b376fee16b917b6-1200.webp</image:loc></image:image>
   </url>
   <url>
-    <loc>https://olafdsouza.com/food/place/kith-treats-williamsburg</loc>
-    <lastmod>2026-03-04</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-    <image:image><image:loc>https://img.olafdsouza.com/food/7ea4e46f2eacc32a-1200.webp</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://olafdsouza.com/food/place/millie-s-coffee-co</loc>
-    <lastmod>2026-10-07</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-    <image:image><image:loc>https://img.olafdsouza.com/food/4c86ae30b8038316-1200.webp</image:loc></image:image>
-  </url>
-  <url>
     <loc>https://olafdsouza.com/food/place/the-jefferson-market</loc>
     <lastmod>2026-02-21</lastmod>
     <changefreq>monthly</changefreq>
@@ -948,13 +1006,6 @@
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <image:image><image:loc>https://img.olafdsouza.com/food/e330e5ba1febf91b-1200.webp</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://olafdsouza.com/food/place/sunday-morning</loc>
-    <lastmod>2026-09-15</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-    <image:image><image:loc>https://img.olafdsouza.com/food/338fae5bd07db8ca-1200.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://olafdsouza.com/food/place/zareen-s-sunnyvale</loc>
@@ -972,27 +1023,12 @@
     <image:image><image:loc>https://img.olafdsouza.com/food/dea06853a63aea26-1200.webp</image:loc></image:image>
   </url>
   <url>
-    <loc>https://olafdsouza.com/food/place/tuk-tuk-thai-isan-street-food</loc>
+    <loc>https://olafdsouza.com/food/place/tiny-tapp-cafe</loc>
     <lastmod>2026-09-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
-    <image:image><image:loc>https://img.olafdsouza.com/food/d45051afb7b5d4e9-1200.webp</image:loc></image:image>
-    <image:image><image:loc>https://img.olafdsouza.com/food/b48c96b2c84bf06a-1200.webp</image:loc></image:image>
-    <image:image><image:loc>https://img.olafdsouza.com/food/bfe3b44d06763e0f-1200.webp</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://olafdsouza.com/food/place/anita-la-mamma-del-gelato</loc>
-    <lastmod>2025-11-23</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-    <image:image><image:loc>https://img.olafdsouza.com/food/1dc73751d4179990-1200.webp</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://olafdsouza.com/food/place/pecking-house-chinatown</loc>
-    <lastmod>2025-11-25</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-    <image:image><image:loc>https://img.olafdsouza.com/food/47e4c8df57656f9b-1200.webp</image:loc></image:image>
+    <image:image><image:loc>https://img.olafdsouza.com/food/22e31fe425c0dba1-1200.webp</image:loc></image:image>
+    <image:image><image:loc>https://img.olafdsouza.com/food/aa60df9c7240f74b-1200.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://olafdsouza.com/food/place/stonemill-matcha</loc>
@@ -1002,11 +1038,13 @@
     <image:image><image:loc>https://img.olafdsouza.com/food/7eacdb4a28ffb876-1200.webp</image:loc></image:image>
   </url>
   <url>
-    <loc>https://olafdsouza.com/food/place/clinton-st-baking-company</loc>
-    <lastmod>2026-06-15</lastmod>
+    <loc>https://olafdsouza.com/food/place/tuk-tuk-thai-isan-street-food</loc>
+    <lastmod>2026-09-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
-    <image:image><image:loc>https://img.olafdsouza.com/food/84273d2c4ee12905-1200.webp</image:loc></image:image>
+    <image:image><image:loc>https://img.olafdsouza.com/food/d45051afb7b5d4e9-1200.webp</image:loc></image:image>
+    <image:image><image:loc>https://img.olafdsouza.com/food/b48c96b2c84bf06a-1200.webp</image:loc></image:image>
+    <image:image><image:loc>https://img.olafdsouza.com/food/bfe3b44d06763e0f-1200.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://olafdsouza.com/food/place/tompkins-square-bagels</loc>
@@ -1014,6 +1052,56 @@
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <image:image><image:loc>https://img.olafdsouza.com/food/11555d1108d04bb9-1200.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://olafdsouza.com/food/place/anita-la-mamma-del-gelato</loc>
+    <lastmod>2025-11-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <image:image><image:loc>https://img.olafdsouza.com/food/1dc73751d4179990-1200.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://olafdsouza.com/food/place/apothecary-espresso-and-coffee</loc>
+    <lastmod>2023-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <image:image><image:loc>https://img.olafdsouza.com/food/a58398e05782820b-1200.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://olafdsouza.com/food/place/pecking-house-chinatown</loc>
+    <lastmod>2025-11-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <image:image><image:loc>https://img.olafdsouza.com/food/47e4c8df57656f9b-1200.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://olafdsouza.com/food/place/clinton-st-baking-company</loc>
+    <lastmod>2026-06-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <image:image><image:loc>https://img.olafdsouza.com/food/84273d2c4ee12905-1200.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://olafdsouza.com/food/place/okiboru-house-of-tsukemen</loc>
+    <lastmod>2026-11-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <image:image><image:loc>https://img.olafdsouza.com/food/f9b01c792338cf32-1200.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://olafdsouza.com/food/place/hidden-grounds-chai-coffee-house-manhattan</loc>
+    <lastmod>2026-06-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <image:image><image:loc>https://img.olafdsouza.com/food/e90b6c91dd673a9b-1200.webp</image:loc></image:image>
+    <image:image><image:loc>https://img.olafdsouza.com/food/232fe8c80dd97a75-1200.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://olafdsouza.com/food/place/jj-s-custard-co</loc>
+    <lastmod>2025-04-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <image:image><image:loc>https://img.olafdsouza.com/food/027feb0820d55848-1200.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://olafdsouza.com/food/place/pho-lucky</loc>
@@ -1025,25 +1113,18 @@
     <image:image><image:loc>https://img.olafdsouza.com/food/1ff06af7b8b58994-1200.webp</image:loc></image:image>
   </url>
   <url>
-    <loc>https://olafdsouza.com/food/place/apothecary-espresso-and-coffee</loc>
-    <lastmod>2023-12-21</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-    <image:image><image:loc>https://img.olafdsouza.com/food/a58398e05782820b-1200.webp</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://olafdsouza.com/food/place/jj-s-custard-co</loc>
-    <lastmod>2025-04-01</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-    <image:image><image:loc>https://img.olafdsouza.com/food/027feb0820d55848-1200.webp</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://olafdsouza.com/food/place/margaritaville</loc>
+    <loc>https://olafdsouza.com/food/place/the-laundromat-sf</loc>
     <lastmod>2026-09-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
-    <image:image><image:loc>https://img.olafdsouza.com/food/2b375896a5eca59a-1200.webp</image:loc></image:image>
+    <image:image><image:loc>https://img.olafdsouza.com/food/4f3932255119db10-1200.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://olafdsouza.com/food/place/louis-coffee-bar</loc>
+    <lastmod>2026-10-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <image:image><image:loc>https://img.olafdsouza.com/food/93ed453504a5c156-1200.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://olafdsouza.com/food/place/trish-s-mini-donuts</loc>
@@ -1053,6 +1134,13 @@
     <image:image><image:loc>https://img.olafdsouza.com/food/0c58574143bcb6c3-1200.webp</image:loc></image:image>
   </url>
   <url>
+    <loc>https://olafdsouza.com/food/place/arabica</loc>
+    <lastmod>2025-11-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <image:image><image:loc>https://img.olafdsouza.com/food/7eb5c55d5d536652-1200.webp</image:loc></image:image>
+  </url>
+  <url>
     <loc>https://olafdsouza.com/food/place/counter-service</loc>
     <lastmod>2026-02-20</lastmod>
     <changefreq>monthly</changefreq>
@@ -1060,19 +1148,11 @@
     <image:image><image:loc>https://img.olafdsouza.com/food/3c56b9d082e0208c-1200.webp</image:loc></image:image>
   </url>
   <url>
-    <loc>https://olafdsouza.com/food/place/hidden-grounds-chai-coffee-house-manhattan</loc>
-    <lastmod>2026-06-06</lastmod>
+    <loc>https://olafdsouza.com/food/place/chicha-san-chen</loc>
+    <lastmod>2025-11-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
-    <image:image><image:loc>https://img.olafdsouza.com/food/e90b6c91dd673a9b-1200.webp</image:loc></image:image>
-    <image:image><image:loc>https://img.olafdsouza.com/food/232fe8c80dd97a75-1200.webp</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://olafdsouza.com/food/place/the-laundromat-sf</loc>
-    <lastmod>2026-09-15</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-    <image:image><image:loc>https://img.olafdsouza.com/food/4f3932255119db10-1200.webp</image:loc></image:image>
+    <image:image><image:loc>https://img.olafdsouza.com/food/fe868076b42736c9-1200.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://olafdsouza.com/food/place/tuptim-thai-cuisine</loc>
@@ -1091,18 +1171,11 @@
     <image:image><image:loc>https://img.olafdsouza.com/food/78535445d813188d-1200.webp</image:loc></image:image>
   </url>
   <url>
-    <loc>https://olafdsouza.com/food/place/louis-coffee-bar</loc>
-    <lastmod>2026-10-07</lastmod>
+    <loc>https://olafdsouza.com/food/place/rollin-bagels-food-truck</loc>
+    <lastmod>2026-10-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
-    <image:image><image:loc>https://img.olafdsouza.com/food/93ed453504a5c156-1200.webp</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://olafdsouza.com/food/place/arabica</loc>
-    <lastmod>2025-11-25</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-    <image:image><image:loc>https://img.olafdsouza.com/food/7eb5c55d5d536652-1200.webp</image:loc></image:image>
+    <image:image><image:loc>https://img.olafdsouza.com/food/dadc04a071b2ecad-1200.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://olafdsouza.com/food/place/chaat-bhavan</loc>
@@ -1113,11 +1186,18 @@
     <image:image><image:loc>https://img.olafdsouza.com/food/96fbd02c8edcc96d-1200.webp</image:loc></image:image>
   </url>
   <url>
-    <loc>https://olafdsouza.com/food/place/chicha-san-chen</loc>
-    <lastmod>2025-11-26</lastmod>
+    <loc>https://olafdsouza.com/food/place/dayglow</loc>
+    <lastmod>2026-06-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
-    <image:image><image:loc>https://img.olafdsouza.com/food/fe868076b42736c9-1200.webp</image:loc></image:image>
+    <image:image><image:loc>https://img.olafdsouza.com/food/a88a9d73dcb6575c-1200.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://olafdsouza.com/food/place/margaritaville</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <image:image><image:loc>https://img.olafdsouza.com/food/2b375896a5eca59a-1200.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://olafdsouza.com/food/place/la-pina-loca</loc>
@@ -1128,18 +1208,11 @@
     <image:image><image:loc>https://img.olafdsouza.com/food/ddac89d6551bef50-1200.webp</image:loc></image:image>
   </url>
   <url>
-    <loc>https://olafdsouza.com/food/place/rollin-bagels-food-truck</loc>
-    <lastmod>2026-10-02</lastmod>
+    <loc>https://olafdsouza.com/food/place/kinhfolk</loc>
+    <lastmod>2026-06-07</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
-    <image:image><image:loc>https://img.olafdsouza.com/food/dadc04a071b2ecad-1200.webp</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://olafdsouza.com/food/place/dayglow</loc>
-    <lastmod>2026-06-21</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-    <image:image><image:loc>https://img.olafdsouza.com/food/a88a9d73dcb6575c-1200.webp</image:loc></image:image>
+    <image:image><image:loc>https://img.olafdsouza.com/food/f084836ac2f99554-1200.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://olafdsouza.com/food/place/ippudo-san-francisco</loc>
@@ -1149,11 +1222,25 @@
     <image:image><image:loc>https://img.olafdsouza.com/food/021229c51f70b08e-1200.webp</image:loc></image:image>
   </url>
   <url>
+    <loc>https://olafdsouza.com/food/place/brooklyn-bagel-coffee-company</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <image:image><image:loc>https://img.olafdsouza.com/food/c20f0779213a2a22-1200.webp</image:loc></image:image>
+  </url>
+  <url>
     <loc>https://olafdsouza.com/food/place/lost-borough-ice-cream</loc>
     <lastmod>2026-10-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <image:image><image:loc>https://img.olafdsouza.com/food/44bca13fcd7ea84d-1200.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://olafdsouza.com/food/place/cahoots-cafe</loc>
+    <lastmod>2025-12-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <image:image><image:loc>https://img.olafdsouza.com/food/c1a398774ac1aa03-1200.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://olafdsouza.com/food/place/eat-thai-ann-arbor</loc>
@@ -1166,25 +1253,11 @@
     <image:image><image:loc>https://img.olafdsouza.com/food/5c230827425446b2-1200.webp</image:loc></image:image>
   </url>
   <url>
-    <loc>https://olafdsouza.com/food/place/kinhfolk</loc>
-    <lastmod>2026-06-07</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-    <image:image><image:loc>https://img.olafdsouza.com/food/f084836ac2f99554-1200.webp</image:loc></image:image>
-  </url>
-  <url>
     <loc>https://olafdsouza.com/food/place/louki-s</loc>
     <lastmod>2026-09-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <image:image><image:loc>https://img.olafdsouza.com/food/3cc86bc907d6f508-1200.webp</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://olafdsouza.com/food/place/brooklyn-bagel-coffee-company</loc>
-    <lastmod>2026-09-15</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-    <image:image><image:loc>https://img.olafdsouza.com/food/c20f0779213a2a22-1200.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://olafdsouza.com/food/place/local-kitchens</loc>
@@ -1194,11 +1267,11 @@
     <image:image><image:loc>https://img.olafdsouza.com/food/211ed92cb981901f-1200.webp</image:loc></image:image>
   </url>
   <url>
-    <loc>https://olafdsouza.com/food/place/cahoots-cafe</loc>
-    <lastmod>2025-12-06</lastmod>
+    <loc>https://olafdsouza.com/food/place/bridge-community-cafe</loc>
+    <lastmod>2026-01-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
-    <image:image><image:loc>https://img.olafdsouza.com/food/c1a398774ac1aa03-1200.webp</image:loc></image:image>
+    <image:image><image:loc>https://img.olafdsouza.com/food/60232eec0b137f29-1200.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://olafdsouza.com/food/place/ma-lou-s-fried-chicken</loc>
@@ -1208,20 +1281,10 @@
     <image:image><image:loc>https://img.olafdsouza.com/food/19deb1c31e5bda54-1200.webp</image:loc></image:image>
   </url>
   <url>
-    <loc>https://olafdsouza.com/food/place/blom-mead-cider</loc>
+    <loc>https://olafdsouza.com/food/place/la-espiga-dorada-bakery</loc>
     <lastmod>2026-09-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
-    <image:image><image:loc>https://img.olafdsouza.com/food/907263b77b5ff605-1200.webp</image:loc></image:image>
-    <image:image><image:loc>https://img.olafdsouza.com/food/4d7823decc724b6b-1200.webp</image:loc></image:image>
-    <image:image><image:loc>https://img.olafdsouza.com/food/0121cc1344ab593d-1200.webp</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://olafdsouza.com/food/place/bridge-community-cafe</loc>
-    <lastmod>2026-01-11</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-    <image:image><image:loc>https://img.olafdsouza.com/food/60232eec0b137f29-1200.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://olafdsouza.com/food/place/faicco-s-italian-specialties</loc>
@@ -1231,11 +1294,17 @@
     <image:image><image:loc>https://img.olafdsouza.com/food/43e7207d9ac9b920-1200.webp</image:loc></image:image>
   </url>
   <url>
-    <loc>https://olafdsouza.com/food/place/taqueria-chingon</loc>
-    <lastmod>2026-03-28</lastmod>
+    <loc>https://olafdsouza.com/food/place/cafe-spaghetti</loc>
+    <lastmod>2026-11-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
-    <image:image><image:loc>https://img.olafdsouza.com/food/e35846ecde9b08bf-1200.webp</image:loc></image:image>
+    <image:image><image:loc>https://img.olafdsouza.com/food/1963380919bb4bfa-1200.webp</image:loc></image:image>
+    <image:image><image:loc>https://img.olafdsouza.com/food/a8af7965a169a901-1200.webp</image:loc></image:image>
+    <image:image><image:loc>https://img.olafdsouza.com/food/0cfbcb7266d840c2-1200.webp</image:loc></image:image>
+    <image:image><image:loc>https://img.olafdsouza.com/food/224b048322bba202-1200.webp</image:loc></image:image>
+    <image:image><image:loc>https://img.olafdsouza.com/food/b2d25b98f0e9544c-1200.webp</image:loc></image:image>
+    <image:image><image:loc>https://img.olafdsouza.com/food/3e179b1c63b3d182-1200.webp</image:loc></image:image>
+    <image:image><image:loc>https://img.olafdsouza.com/food/ecfbefaa0dba2466-1200.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://olafdsouza.com/food/place/culture-an-american-yogurt-company-juice-bar-by-culture</loc>
@@ -1245,10 +1314,18 @@
     <image:image><image:loc>https://img.olafdsouza.com/food/6cd8f63660700df2-1200.webp</image:loc></image:image>
   </url>
   <url>
-    <loc>https://olafdsouza.com/food/place/la-espiga-dorada-bakery</loc>
-    <lastmod>2026-09-15</lastmod>
+    <loc>https://olafdsouza.com/food/place/taqueria-chingon</loc>
+    <lastmod>2026-03-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
+    <image:image><image:loc>https://img.olafdsouza.com/food/e35846ecde9b08bf-1200.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://olafdsouza.com/food/place/teado-tea-shop</loc>
+    <lastmod>2025-11-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <image:image><image:loc>https://img.olafdsouza.com/food/bacb2cc15cea93ba-1200.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://olafdsouza.com/food/place/lumlum</loc>
@@ -1261,11 +1338,32 @@
     <image:image><image:loc>https://img.olafdsouza.com/food/af71b0f6ee715559-1200.webp</image:loc></image:image>
   </url>
   <url>
+    <loc>https://olafdsouza.com/food/place/zingerman-s-next-door-cafe</loc>
+    <lastmod>2025-10-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <image:image><image:loc>https://img.olafdsouza.com/food/8bcca4e9b5cb02b9-1200.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://olafdsouza.com/food/place/attaboy</loc>
+    <lastmod>2026-10-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <image:image><image:loc>https://img.olafdsouza.com/food/73449a8b1ec92a6c-1200.webp</image:loc></image:image>
+  </url>
+  <url>
     <loc>https://olafdsouza.com/food/place/mythos-fit</loc>
     <lastmod>2026-09-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <image:image><image:loc>https://img.olafdsouza.com/food/8fb5582cfc0a28bb-1200.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://olafdsouza.com/food/place/anwar-makkah-bakery-and-grocery</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <image:image><image:loc>https://img.olafdsouza.com/food/5931995c26f45716-1200.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://olafdsouza.com/food/place/the-buffs</loc>
@@ -1283,20 +1381,6 @@
     <image:image><image:loc>https://img.olafdsouza.com/food/a6c3e535618d5bf3-1200.webp</image:loc></image:image>
   </url>
   <url>
-    <loc>https://olafdsouza.com/food/place/teado-tea-shop</loc>
-    <lastmod>2025-11-26</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-    <image:image><image:loc>https://img.olafdsouza.com/food/bacb2cc15cea93ba-1200.webp</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://olafdsouza.com/food/place/zingerman-s-next-door-cafe</loc>
-    <lastmod>2025-10-25</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-    <image:image><image:loc>https://img.olafdsouza.com/food/8bcca4e9b5cb02b9-1200.webp</image:loc></image:image>
-  </url>
-  <url>
     <loc>https://olafdsouza.com/food/place/blue-pad-thai-1992</loc>
     <lastmod>2026-09-30</lastmod>
     <changefreq>monthly</changefreq>
@@ -1304,11 +1388,11 @@
     <image:image><image:loc>https://img.olafdsouza.com/food/7844a6194e4cd0e4-1200.webp</image:loc></image:image>
   </url>
   <url>
-    <loc>https://olafdsouza.com/food/place/anwar-makkah-bakery-and-grocery</loc>
-    <lastmod>2026-09-15</lastmod>
+    <loc>https://olafdsouza.com/food/place/detroit-perk-coffee-house</loc>
+    <lastmod>2026-03-31</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
-    <image:image><image:loc>https://img.olafdsouza.com/food/5931995c26f45716-1200.webp</image:loc></image:image>
+    <image:image><image:loc>https://img.olafdsouza.com/food/e55d5385758bb85f-1200.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://olafdsouza.com/food/place/go-greek-yogurt</loc>
@@ -1338,35 +1422,6 @@
     <image:image><image:loc>https://img.olafdsouza.com/food/6612946371c03303-1200.webp</image:loc></image:image>
   </url>
   <url>
-    <loc>https://olafdsouza.com/food/place/taqueria-ramirez</loc>
-    <lastmod>2026-03-04</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-    <image:image><image:loc>https://img.olafdsouza.com/food/1883a5100edb22e6-1200.webp</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://olafdsouza.com/food/place/detroit-perk-coffee-house</loc>
-    <lastmod>2026-03-31</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-    <image:image><image:loc>https://img.olafdsouza.com/food/e55d5385758bb85f-1200.webp</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://olafdsouza.com/food/place/little-ruby-s-east-village</loc>
-    <lastmod>2026-06-06</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-    <image:image><image:loc>https://img.olafdsouza.com/food/b95764bee6690dbe-1200.webp</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://olafdsouza.com/food/place/bi-rite-creamery</loc>
-    <lastmod>2025-06-22</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-    <image:image><image:loc>https://img.olafdsouza.com/food/95d5bcce8f7f45ea-1200.webp</image:loc></image:image>
-    <image:image><image:loc>https://img.olafdsouza.com/food/99406b86f18b3f72-1200.webp</image:loc></image:image>
-  </url>
-  <url>
     <loc>https://olafdsouza.com/food/place/justin-s-salt-bread</loc>
     <lastmod>2026-09-15</lastmod>
     <changefreq>monthly</changefreq>
@@ -1381,6 +1436,48 @@
     <image:image><image:loc>https://img.olafdsouza.com/food/3efa68c4c5c53df7-1200.webp</image:loc></image:image>
   </url>
   <url>
+    <loc>https://olafdsouza.com/food/place/taqueria-ramirez</loc>
+    <lastmod>2026-03-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <image:image><image:loc>https://img.olafdsouza.com/food/1883a5100edb22e6-1200.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://olafdsouza.com/food/place/bi-rite-creamery</loc>
+    <lastmod>2025-06-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <image:image><image:loc>https://img.olafdsouza.com/food/95d5bcce8f7f45ea-1200.webp</image:loc></image:image>
+    <image:image><image:loc>https://img.olafdsouza.com/food/99406b86f18b3f72-1200.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://olafdsouza.com/food/place/jabal-coffee-house-ann-arbor</loc>
+    <lastmod>2026-03-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <image:image><image:loc>https://img.olafdsouza.com/food/103aae047309c178-1200.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://olafdsouza.com/food/place/little-ruby-s-east-village</loc>
+    <lastmod>2026-06-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <image:image><image:loc>https://img.olafdsouza.com/food/b95764bee6690dbe-1200.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://olafdsouza.com/food/place/philmore-creamery</loc>
+    <lastmod>2026-11-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <image:image><image:loc>https://img.olafdsouza.com/food/8585481a4f04ce57-1200.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://olafdsouza.com/food/place/the-common-cup</loc>
+    <lastmod>2024-06-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://olafdsouza.com/food/place/dubuhaus</loc>
     <lastmod>2026-05-14</lastmod>
     <changefreq>monthly</changefreq>
@@ -1388,6 +1485,21 @@
     <image:image><image:loc>https://img.olafdsouza.com/food/cd2cf7f2975958bc-1200.webp</image:loc></image:image>
     <image:image><image:loc>https://img.olafdsouza.com/food/c4f08bd7df3e8a6a-1200.webp</image:loc></image:image>
     <image:image><image:loc>https://img.olafdsouza.com/food/b022e95d3229fa34-1200.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://olafdsouza.com/food/place/mala-land</loc>
+    <lastmod>2025-12-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <image:image><image:loc>https://img.olafdsouza.com/food/5743689056e75a44-1200.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://olafdsouza.com/food/place/malu-bakery</loc>
+    <lastmod>2026-11-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <image:image><image:loc>https://img.olafdsouza.com/food/285f3e95c68bb366-1200.webp</image:loc></image:image>
+    <image:image><image:loc>https://img.olafdsouza.com/food/ddff151301a08a6d-1200.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://olafdsouza.com/food/place/mike-s-pastry</loc>
@@ -1398,13 +1510,6 @@
     <image:image><image:loc>https://img.olafdsouza.com/food/a6034ff58512ebba-1200.webp</image:loc></image:image>
   </url>
   <url>
-    <loc>https://olafdsouza.com/food/place/mala-land</loc>
-    <lastmod>2025-12-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-    <image:image><image:loc>https://img.olafdsouza.com/food/5743689056e75a44-1200.webp</image:loc></image:image>
-  </url>
-  <url>
     <loc>https://olafdsouza.com/food/place/g-s-coffee-shop</loc>
     <lastmod>2026-10-26</lastmod>
     <changefreq>monthly</changefreq>
@@ -1412,24 +1517,20 @@
     <image:image><image:loc>https://img.olafdsouza.com/food/34ee161f89c889bd-1200.webp</image:loc></image:image>
   </url>
   <url>
-    <loc>https://olafdsouza.com/food/place/jabal-coffee-house-ann-arbor</loc>
-    <lastmod>2026-03-25</lastmod>
+    <loc>https://olafdsouza.com/food/place/coffee-water-lab</loc>
+    <lastmod>2025-05-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
-    <image:image><image:loc>https://img.olafdsouza.com/food/103aae047309c178-1200.webp</image:loc></image:image>
+    <image:image><image:loc>https://img.olafdsouza.com/food/3a9ec63656f3bae2-1200.webp</image:loc></image:image>
   </url>
   <url>
-    <loc>https://olafdsouza.com/food/place/taco-bell-cantina</loc>
+    <loc>https://olafdsouza.com/food/place/blom-mead-cider</loc>
     <lastmod>2026-09-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
-    <image:image><image:loc>https://img.olafdsouza.com/food/bfdebdcbf2e0f07a-1200.webp</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://olafdsouza.com/food/place/the-common-cup</loc>
-    <lastmod>2024-06-05</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
+    <image:image><image:loc>https://img.olafdsouza.com/food/907263b77b5ff605-1200.webp</image:loc></image:image>
+    <image:image><image:loc>https://img.olafdsouza.com/food/4d7823decc724b6b-1200.webp</image:loc></image:image>
+    <image:image><image:loc>https://img.olafdsouza.com/food/0121cc1344ab593d-1200.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://olafdsouza.com/food/place/bun-bo-hue-an-nam</loc>
@@ -1447,6 +1548,13 @@
     <image:image><image:loc>https://img.olafdsouza.com/food/b256173269acaa5f-1200.webp</image:loc></image:image>
   </url>
   <url>
+    <loc>https://olafdsouza.com/food/place/peridot</loc>
+    <lastmod>2026-04-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <image:image><image:loc>https://img.olafdsouza.com/food/0a9cd2c61f205155-1200.webp</image:loc></image:image>
+  </url>
+  <url>
     <loc>https://olafdsouza.com/food/place/jamba</loc>
     <lastmod>2025-11-28</lastmod>
     <changefreq>monthly</changefreq>
@@ -1459,20 +1567,6 @@
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <image:image><image:loc>https://img.olafdsouza.com/food/5325dccf1c008c70-1200.webp</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://olafdsouza.com/food/place/peridot</loc>
-    <lastmod>2026-04-02</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-    <image:image><image:loc>https://img.olafdsouza.com/food/0a9cd2c61f205155-1200.webp</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://olafdsouza.com/food/place/coffee-water-lab</loc>
-    <lastmod>2025-05-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-    <image:image><image:loc>https://img.olafdsouza.com/food/3a9ec63656f3bae2-1200.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://olafdsouza.com/food/place/just-salad</loc>
@@ -1496,40 +1590,11 @@
     <image:image><image:loc>https://img.olafdsouza.com/food/299ca276b475c12d-1200.webp</image:loc></image:image>
   </url>
   <url>
-    <loc>https://olafdsouza.com/food/place/naya-union-square</loc>
-    <lastmod>2026-05-11</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-    <image:image><image:loc>https://img.olafdsouza.com/food/7ddbe12db9a50d36-1200.webp</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://olafdsouza.com/food/place/naisnow-tea-and-bakery-long-island-city</loc>
-    <lastmod>2026-09-24</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-    <image:image><image:loc>https://img.olafdsouza.com/food/7ab33b5069bb7861-1200.webp</image:loc></image:image>
-    <image:image><image:loc>https://img.olafdsouza.com/food/997aa65616517fd0-1200.webp</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://olafdsouza.com/food/place/brava-empanadas</loc>
-    <lastmod>2025-12-28</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-    <image:image><image:loc>https://img.olafdsouza.com/food/44758b4a5c901597-1200.webp</image:loc></image:image>
-  </url>
-  <url>
     <loc>https://olafdsouza.com/food/place/union-cafe</loc>
     <lastmod>2026-10-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <image:image><image:loc>https://img.olafdsouza.com/food/6a453cb3ff8d2754-1200.webp</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://olafdsouza.com/food/place/inday</loc>
-    <lastmod>2026-05-16</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-    <image:image><image:loc>https://img.olafdsouza.com/food/a8c27c9d4621cf61-1200.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://olafdsouza.com/food/place/puerto-rico-s-finest-coffee-co</loc>
@@ -1539,11 +1604,11 @@
     <image:image><image:loc>https://img.olafdsouza.com/food/5334472075b08226-1200.webp</image:loc></image:image>
   </url>
   <url>
-    <loc>https://olafdsouza.com/food/place/backayard-caribbean-grill</loc>
-    <lastmod>2026-08-02</lastmod>
+    <loc>https://olafdsouza.com/food/place/naya-union-square</loc>
+    <lastmod>2026-05-11</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
-    <image:image><image:loc>https://img.olafdsouza.com/food/1deb4417cc482332-1200.webp</image:loc></image:image>
+    <image:image><image:loc>https://img.olafdsouza.com/food/7ddbe12db9a50d36-1200.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://olafdsouza.com/food/place/blue-bottle-coffee</loc>
@@ -1554,11 +1619,55 @@
     <image:image><image:loc>https://img.olafdsouza.com/food/5704fe902775f7c5-1200.webp</image:loc></image:image>
   </url>
   <url>
-    <loc>https://olafdsouza.com/food/place/caffe-ladro-fremont</loc>
-    <lastmod>2025-07-23</lastmod>
+    <loc>https://olafdsouza.com/food/place/brava-empanadas</loc>
+    <lastmod>2025-12-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
-    <image:image><image:loc>https://img.olafdsouza.com/food/7d139e9a9d0517d2-1200.webp</image:loc></image:image>
+    <image:image><image:loc>https://img.olafdsouza.com/food/44758b4a5c901597-1200.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://olafdsouza.com/food/place/chahalo-lic</loc>
+    <lastmod>2026-10-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <image:image><image:loc>https://img.olafdsouza.com/food/5fffd9422d351fa3-1200.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://olafdsouza.com/food/place/inday</loc>
+    <lastmod>2026-05-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <image:image><image:loc>https://img.olafdsouza.com/food/a8c27c9d4621cf61-1200.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://olafdsouza.com/food/place/naisnow-tea-and-bakery-long-island-city</loc>
+    <lastmod>2026-09-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <image:image><image:loc>https://img.olafdsouza.com/food/7ab33b5069bb7861-1200.webp</image:loc></image:image>
+    <image:image><image:loc>https://img.olafdsouza.com/food/997aa65616517fd0-1200.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://olafdsouza.com/food/place/backayard-caribbean-grill</loc>
+    <lastmod>2026-08-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <image:image><image:loc>https://img.olafdsouza.com/food/1deb4417cc482332-1200.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://olafdsouza.com/food/place/sey-coffee</loc>
+    <lastmod>2026-07-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <image:image><image:loc>https://img.olafdsouza.com/food/42999df04a0bbb71-1200.webp</image:loc></image:image>
+    <image:image><image:loc>https://img.olafdsouza.com/food/8fffb2fc9a7b6f45-1200.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://olafdsouza.com/food/place/coro-coffee-roastery</loc>
+    <lastmod>2026-11-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <image:image><image:loc>https://img.olafdsouza.com/food/fa3a8c9b65cc891a-1200.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://olafdsouza.com/food/place/joe-pat-s-nyc</loc>
@@ -1570,19 +1679,11 @@
     <image:image><image:loc>https://img.olafdsouza.com/food/6e34020c2c3ddffd-1200.webp</image:loc></image:image>
   </url>
   <url>
-    <loc>https://olafdsouza.com/food/place/red-gate-bakery</loc>
-    <lastmod>2026-09-15</lastmod>
+    <loc>https://olafdsouza.com/food/place/caffe-ladro-fremont</loc>
+    <lastmod>2025-07-23</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
-    <image:image><image:loc>https://img.olafdsouza.com/food/5e349432988d61a0-1200.webp</image:loc></image:image>
-    <image:image><image:loc>https://img.olafdsouza.com/food/4731a4b6dfc6f260-1200.webp</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://olafdsouza.com/food/place/chahalo-lic</loc>
-    <lastmod>2026-10-01</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-    <image:image><image:loc>https://img.olafdsouza.com/food/5fffd9422d351fa3-1200.webp</image:loc></image:image>
+    <image:image><image:loc>https://img.olafdsouza.com/food/7d139e9a9d0517d2-1200.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://olafdsouza.com/food/place/freighters-eatery-taproom</loc>
@@ -1592,11 +1693,19 @@
     <image:image><image:loc>https://img.olafdsouza.com/food/665ccfea469c1748-1200.webp</image:loc></image:image>
   </url>
   <url>
-    <loc>https://olafdsouza.com/food/place/kween-s</loc>
-    <lastmod>2025-06-30</lastmod>
+    <loc>https://olafdsouza.com/food/place/red-gate-bakery</loc>
+    <lastmod>2026-09-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
-    <image:image><image:loc>https://img.olafdsouza.com/food/a27f6b34f8aabd94-1200.webp</image:loc></image:image>
+    <image:image><image:loc>https://img.olafdsouza.com/food/5e349432988d61a0-1200.webp</image:loc></image:image>
+    <image:image><image:loc>https://img.olafdsouza.com/food/4731a4b6dfc6f260-1200.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://olafdsouza.com/food/place/taco-bell-cantina</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <image:image><image:loc>https://img.olafdsouza.com/food/bfdebdcbf2e0f07a-1200.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://olafdsouza.com/food/place/bj-s-restaurant-brewhouse</loc>
@@ -1607,20 +1716,19 @@
     <image:image><image:loc>https://img.olafdsouza.com/food/07b95f5e95e0e1ac-1200.webp</image:loc></image:image>
   </url>
   <url>
-    <loc>https://olafdsouza.com/food/place/sey-coffee</loc>
-    <lastmod>2026-07-20</lastmod>
+    <loc>https://olafdsouza.com/food/place/little-flower-cafe</loc>
+    <lastmod>2026-03-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
-    <image:image><image:loc>https://img.olafdsouza.com/food/42999df04a0bbb71-1200.webp</image:loc></image:image>
-    <image:image><image:loc>https://img.olafdsouza.com/food/8fffb2fc9a7b6f45-1200.webp</image:loc></image:image>
+    <image:image><image:loc>https://img.olafdsouza.com/food/0984a0046190ae2e-1200.webp</image:loc></image:image>
+    <image:image><image:loc>https://img.olafdsouza.com/food/686cab98ec07281b-1200.webp</image:loc></image:image>
   </url>
   <url>
-    <loc>https://olafdsouza.com/food/place/other-half-brewing-domino-park</loc>
-    <lastmod>2026-09-15</lastmod>
+    <loc>https://olafdsouza.com/food/place/kween-s</loc>
+    <lastmod>2025-06-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
-    <image:image><image:loc>https://img.olafdsouza.com/food/9818f10e9cef9079-1200.webp</image:loc></image:image>
-    <image:image><image:loc>https://img.olafdsouza.com/food/5cf4f5bab8ae81cd-1200.webp</image:loc></image:image>
+    <image:image><image:loc>https://img.olafdsouza.com/food/a27f6b34f8aabd94-1200.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://olafdsouza.com/food/place/the-dixboro-project</loc>
@@ -1639,20 +1747,6 @@
     <image:image><image:loc>https://img.olafdsouza.com/food/02d6bc203c0622a3-1200.webp</image:loc></image:image>
   </url>
   <url>
-    <loc>https://olafdsouza.com/food/place/little-flower-cafe</loc>
-    <lastmod>2026-03-04</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-    <image:image><image:loc>https://img.olafdsouza.com/food/0984a0046190ae2e-1200.webp</image:loc></image:image>
-    <image:image><image:loc>https://img.olafdsouza.com/food/686cab98ec07281b-1200.webp</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://olafdsouza.com/food/place/l-appartement-4f-west-village</loc>
-    <lastmod>2026-09-15</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://olafdsouza.com/food/place/pho-ha-noi-san-jose</loc>
     <lastmod>2026-08-23</lastmod>
     <changefreq>monthly</changefreq>
@@ -1660,11 +1754,10 @@
     <image:image><image:loc>https://img.olafdsouza.com/food/2eea0b77ebf2d9dc-1200.webp</image:loc></image:image>
   </url>
   <url>
-    <loc>https://olafdsouza.com/food/place/fosters-freeze</loc>
-    <lastmod>2026-09-03</lastmod>
+    <loc>https://olafdsouza.com/food/place/l-appartement-4f-west-village</loc>
+    <lastmod>2026-09-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
-    <image:image><image:loc>https://img.olafdsouza.com/food/831f4f6237e015e1-1200.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://olafdsouza.com/food/place/dearborn-meat-market</loc>
@@ -1683,6 +1776,22 @@
     <image:image><image:loc>https://img.olafdsouza.com/food/ef1dc531b896217f-1200.webp</image:loc></image:image>
   </url>
   <url>
+    <loc>https://olafdsouza.com/food/place/fosters-freeze</loc>
+    <lastmod>2026-09-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <image:image><image:loc>https://img.olafdsouza.com/food/831f4f6237e015e1-1200.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://olafdsouza.com/food/place/between-the-bagel-ny</loc>
+    <lastmod>2026-11-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <image:image><image:loc>https://img.olafdsouza.com/food/2741dcfbf3e1169d-1200.webp</image:loc></image:image>
+    <image:image><image:loc>https://img.olafdsouza.com/food/85a194a0d52d30ee-1200.webp</image:loc></image:image>
+    <image:image><image:loc>https://img.olafdsouza.com/food/aa2f143642ee3d9d-1200.webp</image:loc></image:image>
+  </url>
+  <url>
     <loc>https://olafdsouza.com/food/place/churros</loc>
     <lastmod>2026-08-23</lastmod>
     <changefreq>monthly</changefreq>
@@ -1697,11 +1806,11 @@
     <image:image><image:loc>https://img.olafdsouza.com/food/8103d2b1f639708e-1200.webp</image:loc></image:image>
   </url>
   <url>
-    <loc>https://olafdsouza.com/food/place/apollo-bagels</loc>
-    <lastmod>2026-09-15</lastmod>
+    <loc>https://olafdsouza.com/food/place/cafe-lyria</loc>
+    <lastmod>2026-06-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
-    <image:image><image:loc>https://img.olafdsouza.com/food/9999f752b9cbacca-1200.webp</image:loc></image:image>
+    <image:image><image:loc>https://img.olafdsouza.com/food/478ccf4e2d1d581c-1200.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://olafdsouza.com/food/place/slicehaus-pizzeria</loc>
@@ -1711,6 +1820,13 @@
     <image:image><image:loc>https://img.olafdsouza.com/food/ffaffed3b878a581-1200.webp</image:loc></image:image>
   </url>
   <url>
+    <loc>https://olafdsouza.com/food/place/apollo-bagels</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <image:image><image:loc>https://img.olafdsouza.com/food/9999f752b9cbacca-1200.webp</image:loc></image:image>
+  </url>
+  <url>
     <loc>https://olafdsouza.com/food/place/santo-taco</loc>
     <lastmod>2026-07-08</lastmod>
     <changefreq>monthly</changefreq>
@@ -1718,11 +1834,19 @@
     <image:image><image:loc>https://img.olafdsouza.com/food/7eef73543c3f8b16-1200.webp</image:loc></image:image>
   </url>
   <url>
-    <loc>https://olafdsouza.com/food/place/cafe-lyria</loc>
-    <lastmod>2026-06-21</lastmod>
+    <loc>https://olafdsouza.com/food/place/sightglass-coffee</loc>
+    <lastmod>2026-11-07</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
-    <image:image><image:loc>https://img.olafdsouza.com/food/478ccf4e2d1d581c-1200.webp</image:loc></image:image>
+    <image:image><image:loc>https://img.olafdsouza.com/food/0d1af1d80b267a4f-1200.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://olafdsouza.com/food/place/muse-juice-bar</loc>
+    <lastmod>2026-11-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <image:image><image:loc>https://img.olafdsouza.com/food/3f5b4276d5dc0945-1200.webp</image:loc></image:image>
+    <image:image><image:loc>https://img.olafdsouza.com/food/f090c66db6781fdd-1200.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://olafdsouza.com/food/place/fresh-pick</loc>
@@ -1746,6 +1870,21 @@
     <image:image><image:loc>https://img.olafdsouza.com/food/81d406be9fa4e69f-1200.webp</image:loc></image:image>
   </url>
   <url>
+    <loc>https://olafdsouza.com/food/place/espresso-elevado</loc>
+    <lastmod>2025-12-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <image:image><image:loc>https://img.olafdsouza.com/food/61a6249dfddeba50-1200.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://olafdsouza.com/food/place/other-half-brewing-domino-park</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <image:image><image:loc>https://img.olafdsouza.com/food/9818f10e9cef9079-1200.webp</image:loc></image:image>
+    <image:image><image:loc>https://img.olafdsouza.com/food/5cf4f5bab8ae81cd-1200.webp</image:loc></image:image>
+  </url>
+  <url>
     <loc>https://olafdsouza.com/food/place/sweet-sjc</loc>
     <lastmod>2026-09-01</lastmod>
     <changefreq>monthly</changefreq>
@@ -1760,11 +1899,12 @@
     <image:image><image:loc>https://img.olafdsouza.com/food/cef54ce89d8b7426-1200.webp</image:loc></image:image>
   </url>
   <url>
-    <loc>https://olafdsouza.com/food/place/espresso-elevado</loc>
-    <lastmod>2025-12-28</lastmod>
+    <loc>https://olafdsouza.com/food/place/qahwah-house</loc>
+    <lastmod>2025-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
-    <image:image><image:loc>https://img.olafdsouza.com/food/61a6249dfddeba50-1200.webp</image:loc></image:image>
+    <image:image><image:loc>https://img.olafdsouza.com/food/c24d37929aaaf6b5-1200.webp</image:loc></image:image>
+    <image:image><image:loc>https://img.olafdsouza.com/food/1a842e9e954c3241-1200.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://olafdsouza.com/food/place/magnolia-bakery-rockefeller-center</loc>
@@ -1781,19 +1921,11 @@
     <image:image><image:loc>https://img.olafdsouza.com/food/3e1cb776ad6dab41-1200.webp</image:loc></image:image>
   </url>
   <url>
-    <loc>https://olafdsouza.com/food/place/qahwah-house</loc>
-    <lastmod>2025-12-13</lastmod>
+    <loc>https://olafdsouza.com/food/place/the-elk</loc>
+    <lastmod>2025-11-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
-    <image:image><image:loc>https://img.olafdsouza.com/food/c24d37929aaaf6b5-1200.webp</image:loc></image:image>
-    <image:image><image:loc>https://img.olafdsouza.com/food/1a842e9e954c3241-1200.webp</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://olafdsouza.com/food/place/the-last-word</loc>
-    <lastmod>2026-09-15</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-    <image:image><image:loc>https://img.olafdsouza.com/food/6982ba8e60def464-1200.webp</image:loc></image:image>
+    <image:image><image:loc>https://img.olafdsouza.com/food/390421ea90dd9d6e-1200.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://olafdsouza.com/food/place/boston-halal</loc>
@@ -1801,6 +1933,13 @@
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <image:image><image:loc>https://img.olafdsouza.com/food/b098fa8abbc18ac1-1200.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://olafdsouza.com/food/place/tiny-s-apple-cider</loc>
+    <lastmod>2025-08-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <image:image><image:loc>https://img.olafdsouza.com/food/0069e6ae954531dc-1200.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://olafdsouza.com/food/place/upside-pizza</loc>
@@ -1823,18 +1962,11 @@
     <image:image><image:loc>https://img.olafdsouza.com/food/8baf65c745879cb1-1200.webp</image:loc></image:image>
   </url>
   <url>
-    <loc>https://olafdsouza.com/food/place/the-elk</loc>
-    <lastmod>2025-11-25</lastmod>
+    <loc>https://olafdsouza.com/food/place/dutch-bros-coffee</loc>
+    <lastmod>2025-06-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
-    <image:image><image:loc>https://img.olafdsouza.com/food/390421ea90dd9d6e-1200.webp</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://olafdsouza.com/food/place/claude-bakery-nyc</loc>
-    <lastmod>2026-09-15</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-    <image:image><image:loc>https://img.olafdsouza.com/food/ffe2a74759f5022d-1200.webp</image:loc></image:image>
+    <image:image><image:loc>https://img.olafdsouza.com/food/bc425aab6e327b68-1200.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://olafdsouza.com/food/place/hooda-halal-food</loc>
@@ -1844,18 +1976,11 @@
     <image:image><image:loc>https://img.olafdsouza.com/food/57162edf829ded56-1200.webp</image:loc></image:image>
   </url>
   <url>
-    <loc>https://olafdsouza.com/food/place/tiny-s-apple-cider</loc>
-    <lastmod>2025-08-17</lastmod>
+    <loc>https://olafdsouza.com/food/place/claude-bakery-nyc</loc>
+    <lastmod>2026-09-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
-    <image:image><image:loc>https://img.olafdsouza.com/food/0069e6ae954531dc-1200.webp</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://olafdsouza.com/food/place/dutch-bros-coffee</loc>
-    <lastmod>2025-06-30</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-    <image:image><image:loc>https://img.olafdsouza.com/food/bc425aab6e327b68-1200.webp</image:loc></image:image>
+    <image:image><image:loc>https://img.olafdsouza.com/food/ffe2a74759f5022d-1200.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://olafdsouza.com/food/place/poke-fish-sushi</loc>
@@ -1876,6 +2001,13 @@
     <image:image><image:loc>https://img.olafdsouza.com/food/64c8dc2ccbc8fc7b-1200.webp</image:loc></image:image>
   </url>
   <url>
+    <loc>https://olafdsouza.com/food/place/cauldron-ice-cream</loc>
+    <lastmod>2026-08-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <image:image><image:loc>https://img.olafdsouza.com/food/edf42c22e32fcc5a-1200.webp</image:loc></image:image>
+  </url>
+  <url>
     <loc>https://olafdsouza.com/food/place/bombobar</loc>
     <lastmod>2025-01-06</lastmod>
     <changefreq>monthly</changefreq>
@@ -1884,11 +2016,11 @@
     <image:image><image:loc>https://img.olafdsouza.com/food/5fa4edce05e9dcee-1200.webp</image:loc></image:image>
   </url>
   <url>
-    <loc>https://olafdsouza.com/food/place/cauldron-ice-cream</loc>
-    <lastmod>2026-08-25</lastmod>
+    <loc>https://olafdsouza.com/food/place/current-coffee</loc>
+    <lastmod>2026-06-07</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
-    <image:image><image:loc>https://img.olafdsouza.com/food/edf42c22e32fcc5a-1200.webp</image:loc></image:image>
+    <image:image><image:loc>https://img.olafdsouza.com/food/2383e25c100557bd-1200.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://olafdsouza.com/food/place/hunan-taste-restaurant</loc>
@@ -1907,25 +2039,18 @@
     <image:image><image:loc>https://img.olafdsouza.com/food/cf6670a9fe04e8d7-1200.webp</image:loc></image:image>
   </url>
   <url>
+    <loc>https://olafdsouza.com/food/place/the-last-word</loc>
+    <lastmod>2026-09-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <image:image><image:loc>https://img.olafdsouza.com/food/6982ba8e60def464-1200.webp</image:loc></image:image>
+  </url>
+  <url>
     <loc>https://olafdsouza.com/food/place/wanglang</loc>
     <lastmod>2026-06-23</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <image:image><image:loc>https://img.olafdsouza.com/food/792a3b39372420d7-1200.webp</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://olafdsouza.com/food/place/current-coffee</loc>
-    <lastmod>2026-06-07</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-    <image:image><image:loc>https://img.olafdsouza.com/food/2383e25c100557bd-1200.webp</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://olafdsouza.com/food/place/bertucelli-s-la-villa-gourmet</loc>
-    <lastmod>2026-09-02</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-    <image:image><image:loc>https://img.olafdsouza.com/food/862a9a2c331ee5c2-1200.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://olafdsouza.com/food/place/no-stress-coffee</loc>
@@ -1935,11 +2060,11 @@
     <image:image><image:loc>https://img.olafdsouza.com/food/970d2133754058a5-1200.webp</image:loc></image:image>
   </url>
   <url>
-    <loc>https://olafdsouza.com/food/place/chocolate-shoppe-ice-cream</loc>
-    <lastmod>2026-09-20</lastmod>
+    <loc>https://olafdsouza.com/food/place/cuanyue-malatang</loc>
+    <lastmod>2026-11-07</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
-    <image:image><image:loc>https://img.olafdsouza.com/food/bdec534ae2f9a569-1200.webp</image:loc></image:image>
+    <image:image><image:loc>https://img.olafdsouza.com/food/1277c3f38745557e-1200.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://olafdsouza.com/food/place/partners-coffee</loc>
@@ -1947,6 +2072,35 @@
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <image:image><image:loc>https://img.olafdsouza.com/food/0bf1611aef9f106a-1200.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://olafdsouza.com/food/place/bertucelli-s-la-villa-gourmet</loc>
+    <lastmod>2026-09-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <image:image><image:loc>https://img.olafdsouza.com/food/862a9a2c331ee5c2-1200.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://olafdsouza.com/food/place/chocolate-shoppe-ice-cream</loc>
+    <lastmod>2026-09-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <image:image><image:loc>https://img.olafdsouza.com/food/bdec534ae2f9a569-1200.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://olafdsouza.com/food/place/elsewhere-espresso</loc>
+    <lastmod>2026-06-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <image:image><image:loc>https://img.olafdsouza.com/food/586a58696a534826-1200.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://olafdsouza.com/food/place/candy-coated-creamery</loc>
+    <lastmod>2026-05-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <image:image><image:loc>https://img.olafdsouza.com/food/6036865f72a3cf9c-1200.webp</image:loc></image:image>
+    <image:image><image:loc>https://img.olafdsouza.com/food/3301dc34485db81d-1200.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://olafdsouza.com/food/place/tabe</loc>
@@ -1959,19 +2113,11 @@
     <image:image><image:loc>https://img.olafdsouza.com/food/39068d66f622983b-1200.webp</image:loc></image:image>
   </url>
   <url>
-    <loc>https://olafdsouza.com/food/place/candy-coated-creamery</loc>
-    <lastmod>2026-05-04</lastmod>
+    <loc>https://olafdsouza.com/food/place/madman-espresso-greenwich-village</loc>
+    <lastmod>2026-10-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
-    <image:image><image:loc>https://img.olafdsouza.com/food/6036865f72a3cf9c-1200.webp</image:loc></image:image>
-    <image:image><image:loc>https://img.olafdsouza.com/food/3301dc34485db81d-1200.webp</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://olafdsouza.com/food/place/conor-o-neill-s-irish-pub</loc>
-    <lastmod>2026-04-12</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-    <image:image><image:loc>https://img.olafdsouza.com/food/63e9891132aa6c90-1200.webp</image:loc></image:image>
+    <image:image><image:loc>https://img.olafdsouza.com/food/e410678ee5505d22-1200.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://olafdsouza.com/food/place/spiedo</loc>
@@ -1979,13 +2125,6 @@
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <image:image><image:loc>https://img.olafdsouza.com/food/dfbddcdc0e4cc703-1200.webp</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://olafdsouza.com/food/place/elsewhere-espresso</loc>
-    <lastmod>2026-06-01</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-    <image:image><image:loc>https://img.olafdsouza.com/food/586a58696a534826-1200.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://olafdsouza.com/food/place/nothing-bundt-cakes</loc>
@@ -2010,13 +2149,6 @@
     <image:image><image:loc>https://img.olafdsouza.com/food/b2380131eb2e2d55-1200.webp</image:loc></image:image>
   </url>
   <url>
-    <loc>https://olafdsouza.com/food/place/madman-espresso-greenwich-village</loc>
-    <lastmod>2026-10-26</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-    <image:image><image:loc>https://img.olafdsouza.com/food/e410678ee5505d22-1200.webp</image:loc></image:image>
-  </url>
-  <url>
     <loc>https://olafdsouza.com/food/place/utopia-bagels</loc>
     <lastmod>2025-11-26</lastmod>
     <changefreq>monthly</changefreq>
@@ -2031,6 +2163,13 @@
     <image:image><image:loc>https://img.olafdsouza.com/food/018bdac015cb88a9-1200.webp</image:loc></image:image>
   </url>
   <url>
+    <loc>https://olafdsouza.com/food/place/layla-ringo-s</loc>
+    <lastmod>2026-01-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <image:image><image:loc>https://img.olafdsouza.com/food/119fdbf15f92b41a-1200.webp</image:loc></image:image>
+  </url>
+  <url>
     <loc>https://olafdsouza.com/food/place/gupshup</loc>
     <lastmod>2026-07-20</lastmod>
     <changefreq>monthly</changefreq>
@@ -2042,13 +2181,6 @@
     <image:image><image:loc>https://img.olafdsouza.com/food/e4893cbef438f213-1200.webp</image:loc></image:image>
   </url>
   <url>
-    <loc>https://olafdsouza.com/food/place/layla-ringo-s</loc>
-    <lastmod>2026-01-14</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-    <image:image><image:loc>https://img.olafdsouza.com/food/119fdbf15f92b41a-1200.webp</image:loc></image:image>
-  </url>
-  <url>
     <loc>https://olafdsouza.com/food/place/pho-dang</loc>
     <lastmod>2026-08-14</lastmod>
     <changefreq>monthly</changefreq>
@@ -2056,11 +2188,25 @@
     <image:image><image:loc>https://img.olafdsouza.com/food/a182ed2352b16425-1200.webp</image:loc></image:image>
   </url>
   <url>
+    <loc>https://olafdsouza.com/food/place/conor-o-neill-s-irish-pub</loc>
+    <lastmod>2026-04-12</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <image:image><image:loc>https://img.olafdsouza.com/food/63e9891132aa6c90-1200.webp</image:loc></image:image>
+  </url>
+  <url>
     <loc>https://olafdsouza.com/food/place/thonglor-thai-restaurant-queen</loc>
     <lastmod>2026-10-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <image:image><image:loc>https://img.olafdsouza.com/food/98139f2ed1bca72d-1200.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://olafdsouza.com/food/place/acro</loc>
+    <lastmod>2026-05-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <image:image><image:loc>https://img.olafdsouza.com/food/08e1c400d738a953-1200.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://olafdsouza.com/food/place/dj-s-bakery</loc>
@@ -2092,11 +2238,18 @@
     <image:image><image:loc>https://img.olafdsouza.com/food/9d561c3fb44b7b30-1200.webp</image:loc></image:image>
   </url>
   <url>
-    <loc>https://olafdsouza.com/food/place/acro</loc>
-    <lastmod>2026-05-16</lastmod>
+    <loc>https://olafdsouza.com/food/place/hey-yogurt</loc>
+    <lastmod>2026-05-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
-    <image:image><image:loc>https://img.olafdsouza.com/food/08e1c400d738a953-1200.webp</image:loc></image:image>
+    <image:image><image:loc>https://img.olafdsouza.com/food/d8ca665762b73abe-1200.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://olafdsouza.com/food/place/bun-chai-yemeni-coffee-tea</loc>
+    <lastmod>2025-09-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <image:image><image:loc>https://img.olafdsouza.com/food/157de5599926df74-1200.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://olafdsouza.com/food/place/son-del-north</loc>
@@ -2106,20 +2259,6 @@
     <image:image><image:loc>https://img.olafdsouza.com/food/73b32916b16e4edd-1200.webp</image:loc></image:image>
   </url>
   <url>
-    <loc>https://olafdsouza.com/food/place/hey-yogurt</loc>
-    <lastmod>2026-05-13</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-    <image:image><image:loc>https://img.olafdsouza.com/food/d8ca665762b73abe-1200.webp</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://olafdsouza.com/food/place/nox-cookie-bar-downtown-campbell</loc>
-    <lastmod>2025-05-18</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-    <image:image><image:loc>https://img.olafdsouza.com/food/fec37f1c1ed610a7-1200.webp</image:loc></image:image>
-  </url>
-  <url>
     <loc>https://olafdsouza.com/food/place/halalfood</loc>
     <lastmod>2026-05-16</lastmod>
     <changefreq>monthly</changefreq>
@@ -2127,11 +2266,11 @@
     <image:image><image:loc>https://img.olafdsouza.com/food/08a1f415b9954ea3-1200.webp</image:loc></image:image>
   </url>
   <url>
-    <loc>https://olafdsouza.com/food/place/best-bagel-coffee</loc>
-    <lastmod>2026-09-30</lastmod>
+    <loc>https://olafdsouza.com/food/place/nox-cookie-bar-downtown-campbell</loc>
+    <lastmod>2025-05-18</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
-    <image:image><image:loc>https://img.olafdsouza.com/food/462782ed31f784c1-1200.webp</image:loc></image:image>
+    <image:image><image:loc>https://img.olafdsouza.com/food/fec37f1c1ed610a7-1200.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://olafdsouza.com/food/place/bubby-s</loc>
@@ -2148,11 +2287,18 @@
     <image:image><image:loc>https://img.olafdsouza.com/food/cede58db96f6ca01-1200.webp</image:loc></image:image>
   </url>
   <url>
-    <loc>https://olafdsouza.com/food/place/bun-chai-yemeni-coffee-tea</loc>
-    <lastmod>2025-09-04</lastmod>
+    <loc>https://olafdsouza.com/food/place/best-bagel-coffee</loc>
+    <lastmod>2026-09-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
-    <image:image><image:loc>https://img.olafdsouza.com/food/157de5599926df74-1200.webp</image:loc></image:image>
+    <image:image><image:loc>https://img.olafdsouza.com/food/462782ed31f784c1-1200.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://olafdsouza.com/food/place/bb-q-chicken-sunnyvale</loc>
+    <lastmod>2026-11-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <image:image><image:loc>https://img.olafdsouza.com/food/2c78405e03fd2cca-1200.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://olafdsouza.com/food/place/the-bird</loc>
@@ -2169,6 +2315,13 @@
     <image:image><image:loc>https://img.olafdsouza.com/food/940b36527a4908ef-1200.webp</image:loc></image:image>
     <image:image><image:loc>https://img.olafdsouza.com/food/8847599e67cc7414-1200.webp</image:loc></image:image>
     <image:image><image:loc>https://img.olafdsouza.com/food/8847599e67cc7414-1200.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://olafdsouza.com/food/place/moka-co</loc>
+    <lastmod>2025-09-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <image:image><image:loc>https://img.olafdsouza.com/food/1df47793dbf7fbd2-1200.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://olafdsouza.com/food/place/chili-s-grill-bar</loc>
@@ -2196,11 +2349,30 @@
     <image:image><image:loc>https://img.olafdsouza.com/food/74b939ef533b96d5-1200.webp</image:loc></image:image>
   </url>
   <url>
-    <loc>https://olafdsouza.com/food/place/moka-co</loc>
-    <lastmod>2025-09-20</lastmod>
+    <loc>https://olafdsouza.com/food/place/blank-street-coffee</loc>
+    <lastmod>2025-05-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
-    <image:image><image:loc>https://img.olafdsouza.com/food/1df47793dbf7fbd2-1200.webp</image:loc></image:image>
+    <image:image><image:loc>https://img.olafdsouza.com/food/9be62f709b40636b-1200.webp</image:loc></image:image>
+    <image:image><image:loc>https://img.olafdsouza.com/food/2c4555f059f031d7-1200.webp</image:loc></image:image>
+    <image:image><image:loc>https://img.olafdsouza.com/food/f4d2d0b89d1cff30-1200.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://olafdsouza.com/food/place/pavlo-mochi</loc>
+    <lastmod>2026-05-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <image:image><image:loc>https://img.olafdsouza.com/food/87a83404be515e96-1200.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://olafdsouza.com/food/place/jashn</loc>
+    <lastmod>2026-11-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <image:image><image:loc>https://img.olafdsouza.com/food/fb825861a5a9900b-1200.webp</image:loc></image:image>
+    <image:image><image:loc>https://img.olafdsouza.com/food/90a39affd41bd88f-1200.webp</image:loc></image:image>
+    <image:image><image:loc>https://img.olafdsouza.com/food/d0cbf359d67bccee-1200.webp</image:loc></image:image>
+    <image:image><image:loc>https://img.olafdsouza.com/food/fbd11918a04bf01a-1200.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://olafdsouza.com/food/place/el-carboncito-al-estilo-rancho</loc>
@@ -2209,13 +2381,6 @@
     <priority>0.6</priority>
     <image:image><image:loc>https://img.olafdsouza.com/food/2e1f02e14d9f29aa-1200.webp</image:loc></image:image>
     <image:image><image:loc>https://img.olafdsouza.com/food/6fbee602716b8b2e-1200.webp</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://olafdsouza.com/food/place/pavlo-mochi</loc>
-    <lastmod>2026-05-25</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-    <image:image><image:loc>https://img.olafdsouza.com/food/87a83404be515e96-1200.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://olafdsouza.com/food/place/bo-s-bagels</loc>
@@ -2231,15 +2396,6 @@
     <priority>0.6</priority>
     <image:image><image:loc>https://img.olafdsouza.com/food/ad8f7d1f0cf8eb62-1200.webp</image:loc></image:image>
     <image:image><image:loc>https://img.olafdsouza.com/food/551f44ab05a10401-1200.webp</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://olafdsouza.com/food/place/blank-street-coffee</loc>
-    <lastmod>2025-05-16</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-    <image:image><image:loc>https://img.olafdsouza.com/food/9be62f709b40636b-1200.webp</image:loc></image:image>
-    <image:image><image:loc>https://img.olafdsouza.com/food/2c4555f059f031d7-1200.webp</image:loc></image:image>
-    <image:image><image:loc>https://img.olafdsouza.com/food/f4d2d0b89d1cff30-1200.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://olafdsouza.com/food/place/shiro-restaurant</loc>
@@ -2260,15 +2416,6 @@
     <image:image><image:loc>https://img.olafdsouza.com/food/223dd611df62a1c3-1200.webp</image:loc></image:image>
   </url>
   <url>
-    <loc>https://olafdsouza.com/food/place/fish-cheeks</loc>
-    <lastmod>2026-07-17</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-    <image:image><image:loc>https://img.olafdsouza.com/food/6b8e6b3d70eb61dd-1200.webp</image:loc></image:image>
-    <image:image><image:loc>https://img.olafdsouza.com/food/68f1e3a16eef2738-1200.webp</image:loc></image:image>
-    <image:image><image:loc>https://img.olafdsouza.com/food/3938ae37311bf79b-1200.webp</image:loc></image:image>
-  </url>
-  <url>
     <loc>https://olafdsouza.com/food/place/prince-tea-house-east-village</loc>
     <lastmod>2026-05-25</lastmod>
     <changefreq>monthly</changefreq>
@@ -2282,6 +2429,22 @@
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <image:image><image:loc>https://img.olafdsouza.com/food/467cee97accad081-1200.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://olafdsouza.com/food/place/balancero</loc>
+    <lastmod>2026-11-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <image:image><image:loc>https://img.olafdsouza.com/food/a7dba6286cc0b8d4-1200.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://olafdsouza.com/food/place/fish-cheeks</loc>
+    <lastmod>2026-07-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <image:image><image:loc>https://img.olafdsouza.com/food/6b8e6b3d70eb61dd-1200.webp</image:loc></image:image>
+    <image:image><image:loc>https://img.olafdsouza.com/food/68f1e3a16eef2738-1200.webp</image:loc></image:image>
+    <image:image><image:loc>https://img.olafdsouza.com/food/3938ae37311bf79b-1200.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://olafdsouza.com/food/place/culver-s</loc>
@@ -2312,13 +2475,19 @@
     <image:image><image:loc>https://img.olafdsouza.com/food/f05f48f65f66fea9-1200.webp</image:loc></image:image>
   </url>
   <url>
-    <loc>https://olafdsouza.com/food/place/huna</loc>
-    <lastmod>2026-04-12</lastmod>
+    <loc>https://olafdsouza.com/food/place/mindo-chocolate-makers-shop</loc>
+    <lastmod>2026-01-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
-    <image:image><image:loc>https://img.olafdsouza.com/food/9e6ce95f87123dae-1200.webp</image:loc></image:image>
-    <image:image><image:loc>https://img.olafdsouza.com/food/f1b520e18d829e56-1200.webp</image:loc></image:image>
-    <image:image><image:loc>https://img.olafdsouza.com/food/2eb724a42975c1a9-1200.webp</image:loc></image:image>
+    <image:image><image:loc>https://img.olafdsouza.com/food/8fd1b433bd2b83a0-1200.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://olafdsouza.com/food/place/park-at-kims</loc>
+    <lastmod>2026-11-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <image:image><image:loc>https://img.olafdsouza.com/food/b3b2644ef866395c-1200.webp</image:loc></image:image>
+    <image:image><image:loc>https://img.olafdsouza.com/food/882ecb2ad089bc5c-1200.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://olafdsouza.com/food/place/in-n-out-burger</loc>
@@ -2327,13 +2496,6 @@
     <priority>0.6</priority>
     <image:image><image:loc>https://img.olafdsouza.com/food/54d0566522a6348e-1200.webp</image:loc></image:image>
     <image:image><image:loc>https://img.olafdsouza.com/food/96ba4f94e473e263-1200.webp</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://olafdsouza.com/food/place/mindo-chocolate-makers-shop</loc>
-    <lastmod>2026-01-13</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-    <image:image><image:loc>https://img.olafdsouza.com/food/8fd1b433bd2b83a0-1200.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://olafdsouza.com/food/place/first-cup-cafe</loc>
@@ -2348,6 +2510,15 @@
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <image:image><image:loc>https://img.olafdsouza.com/food/08a397ee5c7e4648-1200.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://olafdsouza.com/food/place/huna</loc>
+    <lastmod>2026-04-12</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <image:image><image:loc>https://img.olafdsouza.com/food/9e6ce95f87123dae-1200.webp</image:loc></image:image>
+    <image:image><image:loc>https://img.olafdsouza.com/food/f1b520e18d829e56-1200.webp</image:loc></image:image>
+    <image:image><image:loc>https://img.olafdsouza.com/food/2eb724a42975c1a9-1200.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://olafdsouza.com/food/place/shibam-coffeetm</loc>
@@ -2393,6 +2564,13 @@
     <image:image><image:loc>https://img.olafdsouza.com/food/80ef9e58c3396428-1200.webp</image:loc></image:image>
   </url>
   <url>
+    <loc>https://olafdsouza.com/food/place/black-diesel-coffee</loc>
+    <lastmod>2025-12-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <image:image><image:loc>https://img.olafdsouza.com/food/b68c25c9d3fbad92-1200.webp</image:loc></image:image>
+  </url>
+  <url>
     <loc>https://olafdsouza.com/food/place/slows-bar-bq-ann-arbor</loc>
     <lastmod>2026-05-01</lastmod>
     <changefreq>monthly</changefreq>
@@ -2401,24 +2579,17 @@
     <image:image><image:loc>https://img.olafdsouza.com/food/edc5410d308297bd-1200.webp</image:loc></image:image>
   </url>
   <url>
-    <loc>https://olafdsouza.com/food/place/black-diesel-coffee</loc>
-    <lastmod>2025-12-03</lastmod>
+    <loc>https://olafdsouza.com/food/place/milk-bar</loc>
+    <lastmod>2025-01-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
-    <image:image><image:loc>https://img.olafdsouza.com/food/b68c25c9d3fbad92-1200.webp</image:loc></image:image>
+    <image:image><image:loc>https://img.olafdsouza.com/food/3cf1dee3cd92eeb8-1200.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://olafdsouza.com/food/place/desi-ruchulu-indian-cuisine</loc>
     <lastmod>2026-02-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://olafdsouza.com/food/place/milk-bar</loc>
-    <lastmod>2025-01-06</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-    <image:image><image:loc>https://img.olafdsouza.com/food/3cf1dee3cd92eeb8-1200.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://olafdsouza.com/food/place/sizzling-spot</loc>
@@ -2442,18 +2613,18 @@
     <image:image><image:loc>https://img.olafdsouza.com/food/35c15db95a88b077-1200.webp</image:loc></image:image>
   </url>
   <url>
-    <loc>https://olafdsouza.com/food/place/saint-frank-coffee</loc>
-    <lastmod>2026-08-09</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-    <image:image><image:loc>https://img.olafdsouza.com/food/dece979efceb6717-1200.webp</image:loc></image:image>
-  </url>
-  <url>
     <loc>https://olafdsouza.com/food/place/yoon-s-bakery</loc>
     <lastmod>2025-12-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <image:image><image:loc>https://img.olafdsouza.com/food/92a87488fe6d9455-1200.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://olafdsouza.com/food/place/saint-frank-coffee</loc>
+    <lastmod>2026-08-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <image:image><image:loc>https://img.olafdsouza.com/food/dece979efceb6717-1200.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://olafdsouza.com/food/place/hana-gelateria</loc>
@@ -2525,18 +2696,18 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://olafdsouza.com/food/place/jin-mei-dumpling</loc>
-    <lastmod>2025-11-25</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-    <image:image><image:loc>https://img.olafdsouza.com/food/07d8a2de23938b06-1200.webp</image:loc></image:image>
-  </url>
-  <url>
     <loc>https://olafdsouza.com/food/place/paris-baguette</loc>
     <lastmod>2025-06-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <image:image><image:loc>https://img.olafdsouza.com/food/6419a58516c18eb8-1200.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://olafdsouza.com/food/place/jin-mei-dumpling</loc>
+    <lastmod>2025-11-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <image:image><image:loc>https://img.olafdsouza.com/food/07d8a2de23938b06-1200.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://olafdsouza.com/food/place/pink-pink-tea-shoppe</loc>
@@ -2610,19 +2781,19 @@
     <image:image><image:loc>https://img.olafdsouza.com/food/893705f3755edf52-1200.webp</image:loc></image:image>
   </url>
   <url>
-    <loc>https://olafdsouza.com/food/place/altitude-sky-lounge</loc>
-    <lastmod>2025-08-17</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-    <image:image><image:loc>https://img.olafdsouza.com/food/a9a93366ec4cc130-1200.webp</image:loc></image:image>
-  </url>
-  <url>
     <loc>https://olafdsouza.com/food/place/madras-masala-express</loc>
     <lastmod>2025-10-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <image:image><image:loc>https://img.olafdsouza.com/food/2d8922f51df9cb9b-1200.webp</image:loc></image:image>
     <image:image><image:loc>https://img.olafdsouza.com/food/19da074274a1ced1-1200.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://olafdsouza.com/food/place/altitude-sky-lounge</loc>
+    <lastmod>2025-08-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <image:image><image:loc>https://img.olafdsouza.com/food/a9a93366ec4cc130-1200.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://olafdsouza.com/food/place/meli-froyo</loc>
@@ -2644,6 +2815,13 @@
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <image:image><image:loc>https://img.olafdsouza.com/food/6c93da1aff616d12-1200.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://olafdsouza.com/food/place/another-cafe</loc>
+    <lastmod>2026-11-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <image:image><image:loc>https://img.olafdsouza.com/food/544deb144f388568-1200.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://olafdsouza.com/food/place/la-michoacana-plus-san-jose-ca</loc>
@@ -2677,18 +2855,18 @@
     <image:image><image:loc>https://img.olafdsouza.com/food/13dabc328aaa0658-1200.webp</image:loc></image:image>
   </url>
   <url>
-    <loc>https://olafdsouza.com/food/place/tea-question-mark-tea-manhattan-chinatown</loc>
-    <lastmod>2026-10-01</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-    <image:image><image:loc>https://img.olafdsouza.com/food/85d08574828f94fe-1200.webp</image:loc></image:image>
-  </url>
-  <url>
     <loc>https://olafdsouza.com/food/place/gateside-market</loc>
     <lastmod>2026-09-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <image:image><image:loc>https://img.olafdsouza.com/food/7292a2d243f4797c-1200.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://olafdsouza.com/food/place/tea-question-mark-tea-manhattan-chinatown</loc>
+    <lastmod>2026-10-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <image:image><image:loc>https://img.olafdsouza.com/food/85d08574828f94fe-1200.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://olafdsouza.com/food/place/subtext</loc>
@@ -2707,12 +2885,6 @@
     <image:image><image:loc>https://img.olafdsouza.com/food/8094242fc3975d6e-1200.webp</image:loc></image:image>
   </url>
   <url>
-    <loc>https://olafdsouza.com/food/place/spores-cafe</loc>
-    <lastmod>2025-08-31</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://olafdsouza.com/food/place/kanyakumari</loc>
     <lastmod>2026-07-21</lastmod>
     <changefreq>monthly</changefreq>
@@ -2721,6 +2893,19 @@
     <image:image><image:loc>https://img.olafdsouza.com/food/0c73a13e5feee665-1200.webp</image:loc></image:image>
     <image:image><image:loc>https://img.olafdsouza.com/food/ee4b626623379820-1200.webp</image:loc></image:image>
     <image:image><image:loc>https://img.olafdsouza.com/food/a5242d0e3f262d8f-1200.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://olafdsouza.com/food/place/spores-cafe</loc>
+    <lastmod>2025-08-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://olafdsouza.com/food/place/burger-king</loc>
+    <lastmod>2026-09-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <image:image><image:loc>https://img.olafdsouza.com/food/810b5073c3c11d28-1200.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://olafdsouza.com/food/place/cafe-domestique-willy-street</loc>
@@ -2735,20 +2920,6 @@
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <image:image><image:loc>https://img.olafdsouza.com/food/95ea2722713993d8-1200.webp</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://olafdsouza.com/food/place/burger-king</loc>
-    <lastmod>2026-09-20</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-    <image:image><image:loc>https://img.olafdsouza.com/food/810b5073c3c11d28-1200.webp</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://olafdsouza.com/food/place/oslo-coffee-roasters</loc>
-    <lastmod>2026-06-06</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-    <image:image><image:loc>https://img.olafdsouza.com/food/e67578b3d985a23e-1200.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://olafdsouza.com/food/place/xi-an-famous-foods-court-square-lic</loc>
@@ -2774,11 +2945,11 @@
     <image:image><image:loc>https://img.olafdsouza.com/food/5a9797f2e3cff33f-1200.webp</image:loc></image:image>
   </url>
   <url>
-    <loc>https://olafdsouza.com/food/place/the-red-dot-coffee-company</loc>
-    <lastmod>2025-12-26</lastmod>
+    <loc>https://olafdsouza.com/food/place/oslo-coffee-roasters</loc>
+    <lastmod>2026-06-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
-    <image:image><image:loc>https://img.olafdsouza.com/food/d8e3ee452c920828-1200.webp</image:loc></image:image>
+    <image:image><image:loc>https://img.olafdsouza.com/food/e67578b3d985a23e-1200.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://olafdsouza.com/food/place/sao-mai</loc>
@@ -2788,11 +2959,26 @@
     <image:image><image:loc>https://img.olafdsouza.com/food/dc83e83369fb908a-1200.webp</image:loc></image:image>
   </url>
   <url>
+    <loc>https://olafdsouza.com/food/place/the-red-dot-coffee-company</loc>
+    <lastmod>2025-12-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <image:image><image:loc>https://img.olafdsouza.com/food/d8e3ee452c920828-1200.webp</image:loc></image:image>
+  </url>
+  <url>
     <loc>https://olafdsouza.com/food/place/sumi-sushi</loc>
     <lastmod>2025-08-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <image:image><image:loc>https://img.olafdsouza.com/food/5954f3d340ffe2a6-1200.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://olafdsouza.com/food/place/star-chaat-cuisine</loc>
+    <lastmod>2026-11-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <image:image><image:loc>https://img.olafdsouza.com/food/d31ee2ab03d7fba6-1200.webp</image:loc></image:image>
+    <image:image><image:loc>https://img.olafdsouza.com/food/d98ebb7180025335-1200.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://olafdsouza.com/food/place/dog-bone</loc>
@@ -2831,6 +3017,13 @@
     <image:image><image:loc>https://img.olafdsouza.com/food/87981d74a8d78beb-1200.webp</image:loc></image:image>
   </url>
   <url>
+    <loc>https://olafdsouza.com/food/place/sripraphai</loc>
+    <lastmod>2026-11-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <image:image><image:loc>https://img.olafdsouza.com/food/9946b4b6cf497334-1200.webp</image:loc></image:image>
+  </url>
+  <url>
     <loc>https://olafdsouza.com/food/place/vanam-indian-vegetarian</loc>
     <lastmod>2026-09-20</lastmod>
     <changefreq>monthly</changefreq>
@@ -2846,11 +3039,11 @@
     <image:image><image:loc>https://img.olafdsouza.com/food/5b3cbb2ec9e434b5-1200.webp</image:loc></image:image>
   </url>
   <url>
-    <loc>https://olafdsouza.com/food/place/hajis-restaurant</loc>
-    <lastmod>2025-06-14</lastmod>
+    <loc>https://olafdsouza.com/food/place/yogurtland-sjsu</loc>
+    <lastmod>2025-08-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
-    <image:image><image:loc>https://img.olafdsouza.com/food/76b7500e9cec565a-1200.webp</image:loc></image:image>
+    <image:image><image:loc>https://img.olafdsouza.com/food/1f9d5101f92662cf-1200.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://olafdsouza.com/food/place/arcane-estate-coffee</loc>
@@ -2860,18 +3053,11 @@
     <image:image><image:loc>https://img.olafdsouza.com/food/edc9229edd819fce-1200.webp</image:loc></image:image>
   </url>
   <url>
-    <loc>https://olafdsouza.com/food/place/yogurtland-sjsu</loc>
-    <lastmod>2025-08-17</lastmod>
+    <loc>https://olafdsouza.com/food/place/hajis-restaurant</loc>
+    <lastmod>2025-06-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
-    <image:image><image:loc>https://img.olafdsouza.com/food/1f9d5101f92662cf-1200.webp</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://olafdsouza.com/food/place/amer-s-delicatessen</loc>
-    <lastmod>2025-12-17</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-    <image:image><image:loc>https://img.olafdsouza.com/food/f68b700e00b6c2d1-1200.webp</image:loc></image:image>
+    <image:image><image:loc>https://img.olafdsouza.com/food/76b7500e9cec565a-1200.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://olafdsouza.com/food/place/joe-the-juice</loc>
@@ -2879,6 +3065,13 @@
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <image:image><image:loc>https://img.olafdsouza.com/food/577a6a5b5f5de2d4-1200.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://olafdsouza.com/food/place/amer-s-delicatessen</loc>
+    <lastmod>2025-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <image:image><image:loc>https://img.olafdsouza.com/food/f68b700e00b6c2d1-1200.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://olafdsouza.com/food/place/yumi-yogurt</loc>
@@ -2895,13 +3088,6 @@
     <image:image><image:loc>https://img.olafdsouza.com/food/f960ed70f360db01-1200.webp</image:loc></image:image>
   </url>
   <url>
-    <loc>https://olafdsouza.com/food/place/hunchos-halal-spot</loc>
-    <lastmod>2026-09-21</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-    <image:image><image:loc>https://img.olafdsouza.com/food/b84f4d994085dbd0-1200.webp</image:loc></image:image>
-  </url>
-  <url>
     <loc>https://olafdsouza.com/food/place/arteassan-long-island-city</loc>
     <lastmod>2026-09-25</lastmod>
     <changefreq>monthly</changefreq>
@@ -2909,11 +3095,18 @@
     <image:image><image:loc>https://img.olafdsouza.com/food/3861c75732a82ad4-1200.webp</image:loc></image:image>
   </url>
   <url>
-    <loc>https://olafdsouza.com/food/place/baba-dari-mediterranean-grill</loc>
-    <lastmod>2025-03-11</lastmod>
+    <loc>https://olafdsouza.com/food/place/lao-ma-spicy</loc>
+    <lastmod>2026-10-31</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
-    <image:image><image:loc>https://img.olafdsouza.com/food/3cab31a9e931ed8b-1200.webp</image:loc></image:image>
+    <image:image><image:loc>https://img.olafdsouza.com/food/48301fd21f92704a-1200.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://olafdsouza.com/food/place/hunchos-halal-spot</loc>
+    <lastmod>2026-09-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <image:image><image:loc>https://img.olafdsouza.com/food/b84f4d994085dbd0-1200.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://olafdsouza.com/food/place/le-phin</loc>
@@ -2921,6 +3114,13 @@
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <image:image><image:loc>https://img.olafdsouza.com/food/10c59de11f406564-1200.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://olafdsouza.com/food/place/baba-dari-mediterranean-grill</loc>
+    <lastmod>2025-03-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <image:image><image:loc>https://img.olafdsouza.com/food/3cab31a9e931ed8b-1200.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://olafdsouza.com/food/place/sulbing</loc>
@@ -2937,6 +3137,13 @@
     <image:image><image:loc>https://img.olafdsouza.com/food/88b7892fece0caa2-1200.webp</image:loc></image:image>
   </url>
   <url>
+    <loc>https://olafdsouza.com/food/place/beyond-juicery-eatery</loc>
+    <lastmod>2025-03-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <image:image><image:loc>https://img.olafdsouza.com/food/1aa1534d60e2d788-1200.webp</image:loc></image:image>
+  </url>
+  <url>
     <loc>https://olafdsouza.com/food/place/le-dog-la-soup</loc>
     <lastmod>2026-02-20</lastmod>
     <changefreq>monthly</changefreq>
@@ -2944,18 +3151,18 @@
     <image:image><image:loc>https://img.olafdsouza.com/food/1ac7aeeb1bf93026-1200.webp</image:loc></image:image>
   </url>
   <url>
+    <loc>https://olafdsouza.com/food/place/arisan-tea-coffee-house</loc>
+    <lastmod>2026-11-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <image:image><image:loc>https://img.olafdsouza.com/food/72180c5dbaabbb61-1200.webp</image:loc></image:image>
+  </url>
+  <url>
     <loc>https://olafdsouza.com/food/place/curry-village-pizza-deck</loc>
     <lastmod>2025-08-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <image:image><image:loc>https://img.olafdsouza.com/food/ad9d81bac516b546-1200.webp</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://olafdsouza.com/food/place/beyond-juicery-eatery</loc>
-    <lastmod>2025-03-10</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-    <image:image><image:loc>https://img.olafdsouza.com/food/1aa1534d60e2d788-1200.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://olafdsouza.com/food/place/drip-collective</loc>
@@ -2970,6 +3177,14 @@
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <image:image><image:loc>https://img.olafdsouza.com/food/95875779bf26dd15-1200.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://olafdsouza.com/food/place/master-spicy-hot-pot</loc>
+    <lastmod>2026-11-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <image:image><image:loc>https://img.olafdsouza.com/food/931f94401d2b12e4-1200.webp</image:loc></image:image>
+    <image:image><image:loc>https://img.olafdsouza.com/food/42dc6e3f338dba41-1200.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://olafdsouza.com/food/place/madman-espresso</loc>
@@ -2993,19 +3208,19 @@
     <image:image><image:loc>https://img.olafdsouza.com/food/7e3e23d2f06e082c-1200.webp</image:loc></image:image>
   </url>
   <url>
+    <loc>https://olafdsouza.com/food/place/better-half-coffee-kitchen</loc>
+    <lastmod>2026-11-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <image:image><image:loc>https://img.olafdsouza.com/food/8b26872fdc02ebb4-1200.webp</image:loc></image:image>
+    <image:image><image:loc>https://img.olafdsouza.com/food/de3ba3d9732b2082-1200.webp</image:loc></image:image>
+  </url>
+  <url>
     <loc>https://olafdsouza.com/food/place/nick-the-greek</loc>
     <lastmod>2025-06-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <image:image><image:loc>https://img.olafdsouza.com/food/60d593ef02578447-1200.webp</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://olafdsouza.com/food/place/g-y-bakery-cafe</loc>
-    <lastmod>2025-06-22</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-    <image:image><image:loc>https://img.olafdsouza.com/food/f84d07015b340f57-1200.webp</image:loc></image:image>
-    <image:image><image:loc>https://img.olafdsouza.com/food/fe34ea6ad3302285-1200.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://olafdsouza.com/food/place/nightcap</loc>
@@ -3020,6 +3235,21 @@
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <image:image><image:loc>https://img.olafdsouza.com/food/bf4932d527a9e89d-1200.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://olafdsouza.com/food/place/g-y-bakery-cafe</loc>
+    <lastmod>2025-06-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <image:image><image:loc>https://img.olafdsouza.com/food/f84d07015b340f57-1200.webp</image:loc></image:image>
+    <image:image><image:loc>https://img.olafdsouza.com/food/fe34ea6ad3302285-1200.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://olafdsouza.com/food/place/rivareno-gelato</loc>
+    <lastmod>2025-11-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <image:image><image:loc>https://img.olafdsouza.com/food/e18ce040d30330b4-1200.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://olafdsouza.com/food/place/sixth-street-burger</loc>
@@ -3058,13 +3288,6 @@
     <image:image><image:loc>https://img.olafdsouza.com/food/6c45ee43fbfa589a-1200.webp</image:loc></image:image>
   </url>
   <url>
-    <loc>https://olafdsouza.com/food/place/rivareno-gelato</loc>
-    <lastmod>2025-11-26</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-    <image:image><image:loc>https://img.olafdsouza.com/food/e18ce040d30330b4-1200.webp</image:loc></image:image>
-  </url>
-  <url>
     <loc>https://olafdsouza.com/food/place/starbird-chicken</loc>
     <lastmod>2026-09-20</lastmod>
     <changefreq>monthly</changefreq>
@@ -3084,6 +3307,13 @@
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <image:image><image:loc>https://img.olafdsouza.com/food/943bda39f16c0a73-1200.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://olafdsouza.com/food/place/soft-swerve-jacx-co</loc>
+    <lastmod>2026-11-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <image:image><image:loc>https://img.olafdsouza.com/food/409b7e2b7b6b1583-1200.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://olafdsouza.com/food/place/un-deux-trois</loc>
@@ -3136,13 +3366,6 @@
     <image:image><image:loc>https://img.olafdsouza.com/food/1c7048481eece3c8-1200.webp</image:loc></image:image>
   </url>
   <url>
-    <loc>https://olafdsouza.com/food/place/vanilla-gorilla-cafe</loc>
-    <lastmod>2026-07-21</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-    <image:image><image:loc>https://img.olafdsouza.com/food/15612867207d1a57-1200.webp</image:loc></image:image>
-  </url>
-  <url>
     <loc>https://olafdsouza.com/food/place/moc-mac</loc>
     <lastmod>2026-10-10</lastmod>
     <changefreq>monthly</changefreq>
@@ -3151,12 +3374,11 @@
     <image:image><image:loc>https://img.olafdsouza.com/food/b23eca23c912164e-1200.webp</image:loc></image:image>
   </url>
   <url>
-    <loc>https://olafdsouza.com/food/place/1915-lanzhou-hand-pulled-noodles</loc>
-    <lastmod>2026-06-04</lastmod>
+    <loc>https://olafdsouza.com/food/place/vanilla-gorilla-cafe</loc>
+    <lastmod>2026-07-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
-    <image:image><image:loc>https://img.olafdsouza.com/food/c0ad893001bfaa42-1200.webp</image:loc></image:image>
-    <image:image><image:loc>https://img.olafdsouza.com/food/754427264aa059e9-1200.webp</image:loc></image:image>
+    <image:image><image:loc>https://img.olafdsouza.com/food/15612867207d1a57-1200.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://olafdsouza.com/food/place/ad-astra-bread-co</loc>
@@ -3165,6 +3387,14 @@
     <priority>0.6</priority>
     <image:image><image:loc>https://img.olafdsouza.com/food/0aaf7962f4edcaec-1200.webp</image:loc></image:image>
     <image:image><image:loc>https://img.olafdsouza.com/food/be936723af680ceb-1200.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://olafdsouza.com/food/place/1915-lanzhou-hand-pulled-noodles</loc>
+    <lastmod>2026-06-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <image:image><image:loc>https://img.olafdsouza.com/food/c0ad893001bfaa42-1200.webp</image:loc></image:image>
+    <image:image><image:loc>https://img.olafdsouza.com/food/754427264aa059e9-1200.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://olafdsouza.com/food/place/swadesi-cafe</loc>
