@@ -10,6 +10,16 @@ const analyticsInitScript = `(() => {
   const scriptSrc = "https://olaf-mv3.vercel.app/x.js";
   const websiteId = "678d097c-e83c-4f9f-940d-e47bbd679f5e";
 
+  // Skip automated browsers: ones that say so, and headless Chrome posing as an
+  // Android phone with an iPhone-sized screen (DevTools' default mobile emulation).
+  const isAutomated =
+    navigator.webdriver ||
+    /HeadlessChrome/.test(navigator.userAgent) ||
+    (/Android/.test(navigator.userAgent) && screen.width === 375 && screen.height === 812);
+  if (isAutomated) {
+    return;
+  }
+
   const loadAnalytics = () => {
     if (document.querySelector('script[src="' + scriptSrc + '"]')) {
       return;
