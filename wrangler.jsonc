@@ -12,7 +12,13 @@
 	"main": "src/server.ts",
 	"observability": {
 		"enabled": true
-	}
+	},
+	"ai_search_namespaces": [
+		{
+			"binding": "AI_SEARCH",
+			"namespace": "default"
+		}
+	]
 	/**
 	 * Smart Placement
 	 * https://developers.cloudflare.com/workers/configuration/smart-placement/#smart-placement
