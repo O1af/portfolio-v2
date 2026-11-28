@@ -7,8 +7,9 @@ import {
   socialUrls,
   siteMetadata,
 } from "@/components/Info";
+import type { AiSearchResult } from "@/lib/ai-search";
 
-export type SearchGroup = "Actions" | "Navigate" | "Blog" | "Food";
+export type SearchGroup = "Actions" | "Navigate" | "Blog" | "Food" | "AI Search";
 
 export type SearchItem = {
   id: string;
@@ -28,6 +29,10 @@ export type SearchItem = {
       to: "/" | "/blog" | "/blog/$slug" | "/food" | "/food/$region/$guide" | "/food/place/$slug" | "/connections";
       params?: Record<string, string>;
       hash?: string;
+    }
+  | {
+      type: "link";
+      href: string;
     }
 );
 
@@ -383,6 +388,27 @@ export function foodSearchItems(entries: FoodSearchEntry[]): SearchItem[] {
           priority: 30,
         }
   );
+}
+
+export function itemPath(item: SearchItem): string | undefined {
+  if (item.type === "link") return item.href;
+  if (item.type === "route") return item.to.replace(/\$(\w+)/g, (_, key: string) => item.params?.[key] ?? "");
+  return undefined;
+}
+
+export function aiSearchItems(results: AiSearchResult[], exclude: Set<string>): SearchItem[] {
+  return results
+    .filter((result) => !exclude.has(result.path))
+    .map((result) => ({
+      id: `ai-${result.path}`,
+      type: "link" as const,
+      href: result.path,
+      title: result.title,
+      subtitle: result.preview,
+      keywords: [],
+      group: "AI Search" as const,
+      priority: 0,
+    }));
 }
 
 export function searchIndex(items: SearchItem[], query: string, limit = 16): SearchMatch[] {

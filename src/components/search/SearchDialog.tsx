@@ -21,6 +21,7 @@ import {
   Linkedin,
   Mail,
   Search,
+  Sparkles,
   Utensils,
 } from "lucide-react";
 
@@ -38,7 +39,9 @@ import {
 } from "@/components/ui/command";
 import { scrollToHashTarget } from "@/lib/hash-scroll";
 import type { SearchItem } from "@/components/search/search-index";
+import type { AiSearchResult } from "@/lib/ai-search";
 import { getFoodSearch } from "@/lib/food-api";
+import { searchWithAi } from "@/lib/ai-search-api";
 
 
 function itemIcon(item: SearchItem) {
@@ -48,6 +51,7 @@ function itemIcon(item: SearchItem) {
     return Linkedin;
   }
 
+  if (item.group === "AI Search") return Sparkles;
   if (item.group === "Blog") return FileText;
   if (item.group === "Food") return Utensils;
 
@@ -115,14 +119,20 @@ export default function SearchDialog({
   const [siteItems, setSiteItems] = useState<SearchItem[] | null>(null);
   const [foodItems, setFoodItems] = useState<SearchItem[]>([]);
   const index = useMemo(() => (siteItems ? [...siteItems, ...foodItems] : null), [siteItems, foodItems]);
-  const [searchIndex, setSearchIndex] = useState<typeof import("@/components/search/search-index").searchIndex>();
+  const [searchModule, setSearchModule] = useState<typeof import("@/components/search/search-index")>();
+  const [aiResults, setAiResults] = useState<AiSearchResult[]>([]);
   const deferredQuery = useDeferredValue(query);
 
   const isSearching = deferredQuery.trim().length > 0;
   const matches = useMemo(
-    () => (isSearching && index && searchIndex ? searchIndex(index, deferredQuery) : []),
-    [deferredQuery, index, isSearching, searchIndex]
+    () => (isSearching && index && searchModule ? searchModule.searchIndex(index, deferredQuery) : []),
+    [deferredQuery, index, isSearching, searchModule]
   );
+  const aiItems = useMemo(() => {
+    if (!isSearching || !searchModule) return [];
+    const shown = new Set(matches.map((match) => searchModule.itemPath(match.item)).filter((path) => path !== undefined));
+    return searchModule.aiSearchItems(aiResults, shown);
+  }, [aiResults, isSearching, matches, searchModule]);
   const quickActions = useMemo(
     () => (index ?? []).filter((item) => QUICK_ACTION_IDS.has(item.id)),
     [index]
@@ -132,7 +142,7 @@ export default function SearchDialog({
     const modulePromise = import("@/components/search/search-index");
     void modulePromise.then((module) =>
       startTransition(() => {
-        setSearchIndex(() => module.searchIndex);
+        setSearchModule(module);
         setSiteItems(module.buildSearchIndex());
       })
     );
@@ -150,13 +160,35 @@ export default function SearchDialog({
   }, [open]);
 
   useEffect(() => {
+    const trimmed = deferredQuery.trim();
+    if (trimmed.length < 3) {
+      setAiResults([]);
+      return;
+    }
+
+    let cancelled = false;
+    const timer = setTimeout(() => {
+      searchWithAi({ data: { query: trimmed } })
+        .then((results) => {
+          if (!cancelled) startTransition(() => setAiResults(results));
+        })
+        .catch(() => undefined);
+    }, 300);
+
+    return () => {
+      cancelled = true;
+      clearTimeout(timer);
+    };
+  }, [deferredQuery]);
+
+  useEffect(() => {
     if (isSearching) {
-      setSelectedValue(matches[0]?.item.id ?? "");
+      setSelectedValue(matches[0]?.item.id ?? aiItems[0]?.id ?? "");
       return;
     }
 
     setSelectedValue(quickActions[0]?.id ?? "");
-  }, [isSearching, matches, quickActions]);
+  }, [isSearching, matches, aiItems, quickActions]);
 
   const runAction = (item: SearchItem) => {
     if (item.type === "action") {
@@ -168,6 +200,12 @@ export default function SearchDialog({
         window.open(socialUrls.linkedin, "_blank", "noopener,noreferrer");
       }
 
+      onOpenChange(false);
+      return;
+    }
+
+    if (item.type === "link") {
+      void router.navigate({ href: item.href });
       onOpenChange(false);
       return;
     }
@@ -218,16 +256,25 @@ export default function SearchDialog({
             ) : null}
 
             {isSearching ? (
-              <CommandGroup heading="Best matches">
-                {matches.map((match) => (
-                  <PaletteItem
-                    key={match.item.id}
-                    item={match.item}
-                    preview={match.preview}
-                    onSelect={() => runAction(match.item)}
-                  />
-                ))}
-              </CommandGroup>
+              <>
+                <CommandGroup heading="Best matches">
+                  {matches.map((match) => (
+                    <PaletteItem
+                      key={match.item.id}
+                      item={match.item}
+                      preview={match.preview}
+                      onSelect={() => runAction(match.item)}
+                    />
+                  ))}
+                </CommandGroup>
+                {aiItems.length > 0 ? (
+                  <CommandGroup heading="AI Search">
+                    {aiItems.map((item) => (
+                      <PaletteItem key={item.id} item={item} onSelect={() => runAction(item)} />
+                    ))}
+                  </CommandGroup>
+                ) : null}
+              </>
             ) : (
               <CommandGroup heading="Quick actions">
                 {quickActions.map((item) => (
