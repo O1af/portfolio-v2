@@ -20,6 +20,26 @@ const analyticsInitScript = `(() => {
     return;
   }
 
+  // Measurement: record an "engaged" event on the first real interaction, to see how
+  // many human visitors would be lost by counting only sessions that interact.
+  const interactions = ["scroll", "pointermove", "pointerdown", "touchstart", "keydown"];
+  const onInteract = (event) => {
+    if (!event.isTrusted) {
+      return;
+    }
+    interactions.forEach((type) => window.removeEventListener(type, onInteract, true));
+    // The tracker loads when the page goes idle, so wait for it (up to 15s; it may be blocked).
+    const send = (tries) => {
+      if (window.umami) {
+        window.umami.track("engaged");
+      } else if (tries > 0) {
+        window.setTimeout(() => send(tries - 1), 500);
+      }
+    };
+    send(30);
+  };
+  interactions.forEach((type) => window.addEventListener(type, onInteract, { capture: true, passive: true }));
+
   const loadAnalytics = () => {
     if (document.querySelector('script[src="' + scriptSrc + '"]')) {
       return;
