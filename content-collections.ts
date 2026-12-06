@@ -94,6 +94,7 @@ const foodPlaces = defineCollection({
   schema: z.object({
     id: z.number().int(),
     status: z.enum(["draft", "done", "hidden"]),
+    name: z.string().optional(),
     dishes: z
       .array(z.object({ name: z.string(), must_order: z.boolean().default(false) }))
       .optional(),
