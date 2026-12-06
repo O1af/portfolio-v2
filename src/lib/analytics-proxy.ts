@@ -1,6 +1,6 @@
 // First-party proxy for the self-hosted Umami instance. The tracker is served from
 // /x.js (always the latest build, cached briefly) and posts to /d, which forwards to
-// Umami with the visitor's IP and location, except for traffic from data centres.
+// Umami with the visitor's IP, except for traffic from data centres.
 // Real people browse from home, mobile and office networks; the scrapers inflating
 // the stats run on cloud servers, whatever browser and screen they claim to have.
 
@@ -37,7 +37,7 @@ const HOSTING_ASNS = new Set([
 ]);
 const HOSTING_NAME = /hosting|data ?cent(er|re)|\bvps\b/i;
 
-type CfProps = { asn?: number; asOrganization?: string; country?: string; regionCode?: string; city?: string };
+type CfProps = { asn?: number; asOrganization?: string; country?: string };
 
 const isDataCentre = (cf: CfProps) =>
   (cf.asn !== undefined && HOSTING_ASNS.has(cf.asn)) || HOSTING_NAME.test(cf.asOrganization ?? "");
@@ -50,20 +50,22 @@ async function collect(request: Request): Promise<Response> {
     return Response.json({});
   }
 
+  // Cloudflare strips client-IP and location headers from a Worker's outbound requests,
+  // so pass the visitor's IP in the payload, which Umami geolocates itself.
+  const body = await request.json<{ payload?: Record<string, unknown> }>().catch(() => null);
+  if (!body?.payload) return Response.json({}, { status: 400 });
+  body.payload.ip = request.headers.get("cf-connecting-ip") ?? undefined;
+
   const headers = new Headers({
-    "content-type": request.headers.get("content-type") ?? "application/json",
+    "content-type": "application/json",
     "user-agent": request.headers.get("user-agent") ?? "",
-    "true-client-ip": request.headers.get("cf-connecting-ip") ?? "",
-    "cf-ipcountry": cf.country ?? "",
-    "cf-region-code": cf.regionCode ?? "",
-    "cf-ipcity": encodeURIComponent(cf.city ?? ""),
   });
   for (const name of ["accept-language", "x-umami-cache"]) {
     const value = request.headers.get(name);
     if (value) headers.set(name, value);
   }
 
-  const upstream = await fetch(UMAMI + COLLECT_PATH, { method: "POST", headers, body: request.body });
+  const upstream = await fetch(UMAMI + COLLECT_PATH, { method: "POST", headers, body: JSON.stringify(body) });
   return new Response(upstream.body, {
     status: upstream.status,
     headers: { "content-type": upstream.headers.get("content-type") ?? "application/json" },
