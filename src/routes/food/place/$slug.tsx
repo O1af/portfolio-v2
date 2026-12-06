@@ -47,7 +47,7 @@ export const Route = createFileRoute("/food/place/$slug")({
     return {
       meta: [
         ...foodMeta({
-          title: placeTitle(place.name, place.city, place.neighborhood),
+          title: placeTitle(place.name, place.city, place.neighborhood, place.photos.length > 0),
           description,
           url,
           og: place.og,

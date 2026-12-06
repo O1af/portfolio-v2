@@ -16,20 +16,26 @@ describe("brandName", () => {
 
 describe("placeTitle", () => {
   it("names the town outside New York", () => {
-    expect(placeTitle("Satkar", "Sunnyvale, CA", "Sunnyvale West")).toBe("Satkar Review – Sunnyvale");
+    expect(placeTitle("Satkar", "Sunnyvale, CA", "Sunnyvale West", false)).toBe("Satkar Review – Sunnyvale");
+  });
+
+  it("mentions photos when there are some", () => {
+    expect(placeTitle("Satkar", "Sunnyvale, CA", undefined, true)).toBe("Satkar Review & Photos – Sunnyvale");
   });
 
   it("names the neighborhood in New York", () => {
-    expect(placeTitle("Question Mark Tea", "New York, NY", "Chinatown")).toBe("Question Mark Tea Review – Chinatown, NYC");
+    expect(placeTitle("Question Mark Tea", "New York, NY", "Chinatown", true)).toBe(
+      "Question Mark Tea Review & Photos – Chinatown, NYC"
+    );
   });
 
   it("falls back to NYC when the neighborhood makes it too long", () => {
-    expect(placeTitle("Cafe Spaghetti", "New York, NY", "Columbia Street Waterfront District")).toBe(
-      "Cafe Spaghetti Review – NYC"
+    expect(placeTitle("Cafe Spaghetti", "New York, NY", "Columbia Street Waterfront District", true)).toBe(
+      "Cafe Spaghetti Review & Photos – NYC"
     );
   });
 
   it("doesn't repeat a town already in the name", () => {
-    expect(placeTitle("Eat Thai Ann Arbor", "Ann Arbor, MI")).toBe("Eat Thai Ann Arbor Review");
+    expect(placeTitle("Eat Thai Ann Arbor", "Ann Arbor, MI", undefined, true)).toBe("Eat Thai Ann Arbor Review & Photos");
   });
 });

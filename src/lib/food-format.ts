@@ -45,17 +45,17 @@ export function brandName(name: string): string {
 }
 
 /**
- * "Question Mark Tea Review – Chinatown, NYC": what people search for, in the order they type it.
- * New York places get their neighborhood when it fits in the ~60 characters Google shows; elsewhere the
- * town is enough.
+ * "Question Mark Tea Review & Photos – Chinatown, NYC": what people search for, in the order they type it
+ * ("<place> reviews", "<place> photos"). New York places get their neighborhood when it fits in the
+ * ~60 characters Google shows; elsewhere the town is enough.
  */
-export function placeTitle(name: string, city: string, neighborhood?: string): string {
-  const brand = brandName(name);
+export function placeTitle(name: string, city: string, neighborhood: string | undefined, hasPhotos: boolean): string {
+  const lead = `${brandName(name)} Review${hasPhotos ? " & Photos" : ""}`;
   const town = cityName(city);
-  if (brand.toLowerCase().includes(town.toLowerCase())) return `${brand} Review`;
-  if (city !== "New York, NY") return `${brand} Review – ${town}`;
-  const local = `${brand} Review – ${neighborhood}, NYC`;
-  return neighborhood && local.length <= 60 ? local : `${brand} Review – NYC`;
+  if (lead.toLowerCase().includes(town.toLowerCase())) return lead;
+  if (city !== "New York, NY") return `${lead} – ${town}`;
+  const local = `${lead} – ${neighborhood}, NYC`;
+  return neighborhood && local.length <= 60 ? local : `${lead} – NYC`;
 }
 
 /** "Thai spot", "coffee shop", "dessert spot": what the place is, for search snippets. */
