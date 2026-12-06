@@ -63,6 +63,21 @@
     ]
   },
   {
+    "slug": "dallas-fort-worth",
+    "name": "Dallas–Fort Worth",
+    "cities": [
+      "Dallas, TX",
+      "Fort Worth, TX",
+      "Plano, TX",
+      "Grapevine, TX",
+      "Southlake, TX",
+      "Keller, TX",
+      "Trophy Club, TX",
+      "Haslet, TX",
+      "Northlake, TX"
+    ]
+  },
+  {
     "slug": "san-francisco",
     "name": "San Francisco",
     "cities": [
