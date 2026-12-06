@@ -7,7 +7,7 @@ import { jsonLd } from "@/lib/seo";
 import appCss from "../styles.css?url";
 
 const analyticsInitScript = `(() => {
-  const scriptSrc = "https://olaf-mv3.vercel.app/x.js";
+  const scriptSrc = "/x.js"; // proxied to Umami by src/lib/analytics-proxy.ts
   const websiteId = "678d097c-e83c-4f9f-940d-e47bbd679f5e";
 
   // Skip automated browsers: ones that say so, and headless Chrome posing as an
@@ -19,26 +19,6 @@ const analyticsInitScript = `(() => {
   if (isAutomated) {
     return;
   }
-
-  // Measurement: record an "engaged" event on the first real interaction, to see how
-  // many human visitors would be lost by counting only sessions that interact.
-  const interactions = ["scroll", "pointermove", "pointerdown", "touchstart", "keydown"];
-  const onInteract = (event) => {
-    if (!event.isTrusted) {
-      return;
-    }
-    interactions.forEach((type) => window.removeEventListener(type, onInteract, true));
-    // The tracker loads when the page goes idle, so wait for it (up to 15s; it may be blocked).
-    const send = (tries) => {
-      if (window.umami) {
-        window.umami.track("engaged");
-      } else if (tries > 0) {
-        window.setTimeout(() => send(tries - 1), 500);
-      }
-    };
-    send(30);
-  };
-  interactions.forEach((type) => window.addEventListener(type, onInteract, { capture: true, passive: true }));
 
   const loadAnalytics = () => {
     if (document.querySelector('script[src="' + scriptSrc + '"]')) {

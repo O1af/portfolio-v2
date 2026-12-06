@@ -5,9 +5,10 @@
 // of inside a request's 10 ms CPU budget.
 import handler from "@tanstack/react-start/server-entry";
 import "./lib/food";
+import { analyticsProxy } from "./lib/analytics-proxy";
 
 export default {
   fetch(request: Request) {
-    return handler.fetch(request);
+    return analyticsProxy(request) ?? handler.fetch(request);
   },
 };
