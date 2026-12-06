@@ -12,7 +12,7 @@ Everything under `/food` on the site comes from these files, merged at build tim
 
 ## Place overlays
 
-Frontmatter: `id` (links to the place; slugs can change), `status`, optional `dishes` and `photos`, `updated`.
+Frontmatter: `id` (links to the place; slugs can change), `status`, optional `name` (replaces a messy imported name), `dishes` and `photos`, `updated`.
 
 - `draft`: the imported note keeps showing; the body is ignored.
 - `done`: the body shows (an empty body means no note).

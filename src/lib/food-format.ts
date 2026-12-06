@@ -34,6 +34,30 @@ export function placeType(category: Category, kind?: Kind, cuisines?: string[]):
 export const titleKind = (category: Category, kind?: Kind) =>
   kind === "tea" ? "tea & boba" : KIND_OF_PLACE[category].toLowerCase();
 
+/** The name without a branch or company suffix: "Idly Express - Almaden" → "Idly Express". */
+export function brandName(name: string): string {
+  const brand = name
+    .replace(/,? (Inc|LLC)\.?$/i, "")
+    .replace(/ - [^-]+$/, "")
+    .replace(/ \([^()]+\)$/, "")
+    .trim();
+  return brand.length >= 3 ? brand : name;
+}
+
+/**
+ * "Question Mark Tea Review – Chinatown, NYC": what people search for, in the order they type it.
+ * New York places get their neighborhood when it fits in the ~60 characters Google shows; elsewhere the
+ * town is enough.
+ */
+export function placeTitle(name: string, city: string, neighborhood?: string): string {
+  const brand = brandName(name);
+  const town = cityName(city);
+  if (brand.toLowerCase().includes(town.toLowerCase())) return `${brand} Review`;
+  if (city !== "New York, NY") return `${brand} Review – ${town}`;
+  const local = `${brand} Review – ${neighborhood}, NYC`;
+  return neighborhood && local.length <= 60 ? local : `${brand} Review – NYC`;
+}
+
 /** "Thai spot", "coffee shop", "dessert spot": what the place is, for search snippets. */
 export function describeKind(category: Category, kind?: Kind, cuisines?: string[]): string {
   if (category === "restaurants" && cuisines?.length) return `${cuisines[0]} spot`;

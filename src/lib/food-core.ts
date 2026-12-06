@@ -65,6 +65,8 @@ export type OverlayStatus = "draft" | "done" | "hidden";
 export type Overlay = {
   id: number;
   status: OverlayStatus;
+  /** Replaces the imported name, e.g. to tidy "? Tea (Question Mark Tea) - Manhattan Chinatown". */
+  name?: string;
   dishes?: Dish[];
   /** Photos added by hand (`pnpm food:photo`), shown before the imported ones. */
   photos?: Photo[];
@@ -122,6 +124,7 @@ export function mergePlace(source: SourcePlace, overlay?: Overlay): Place {
   const hasPage = !hidden && (photos.length > 0 || Boolean(note));
   return {
     ...source,
+    name: overlay?.name ?? source.name,
     note,
     dishes: overlay?.dishes ?? [],
     photos,
@@ -382,6 +385,7 @@ export function applyListFilters<T extends { kind?: Kind; area?: string; score: 
 export type OverlayDoc = {
   id: number;
   status: OverlayStatus;
+  name?: string;
   dishes?: { name: string; must_order?: boolean }[];
   photos?: Photo[];
   lastModified?: string;
@@ -424,6 +428,7 @@ export function assembleFood(
       {
         id: doc.id,
         status: doc.status,
+        name: doc.name,
         dishes: doc.dishes?.map((d) => ({ name: d.name, ...(d.must_order && { mustOrder: true }) })),
         photos: doc.photos,
         updated: doc.lastModified,

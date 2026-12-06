@@ -1,6 +1,5 @@
 import { createFileRoute, Link, notFound } from "@tanstack/react-router";
 import * as stylex from "@stylexjs/stylex";
-import { personalInfo } from "@/components/Info";
 import { Crumbs, FoodMain, HowIRate, Lead, PageTitle, SectionHeading, crumbStyles } from "@/components/food/layout";
 import { PlaceRows } from "@/components/food/PlaceRows";
 import { getElsewhere } from "@/lib/food-api";
@@ -22,7 +21,7 @@ export const Route = createFileRoute("/food/elsewhere")({
     const cities = view.sections.map((s) => s.name);
     const description = `${view.count} places I've rated on trips outside my usual cities: ${cities.slice(0, 5).join(", ")}${cities.length > 5 ? " and more" : ""}.`;
     return {
-      meta: foodMeta({ title: `Elsewhere: ${view.count} places from trips | ${personalInfo.name}`, description, url, og: view.og }),
+      meta: foodMeta({ title: `Elsewhere: ${view.count} places from trips`, description, url, og: view.og }),
       links: [{ rel: "canonical", href: url }],
       scripts: [
         jsonLd({ ...itemList("Elsewhere", url, view.sections.flatMap((s) => s.rows)), description }),

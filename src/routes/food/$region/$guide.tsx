@@ -1,7 +1,6 @@
 import { createFileRoute, Link, notFound } from "@tanstack/react-router";
 import { useEffect, type ReactNode } from "react";
 import * as stylex from "@stylexjs/stylex";
-import { personalInfo } from "@/components/Info";
 import { describeFilters, FilterBar, hasFilters } from "@/components/food/FilterBar";
 import { Crumbs, FoodMain, HowIRate, Lead, PageTitle, crumbStyles } from "@/components/food/layout";
 import { MiniHeader } from "@/components/food/MiniHeader";
@@ -35,7 +34,7 @@ export const Route = createFileRoute("/food/$region/$guide")({
       ? guide.description
       : `${guide.description} ${count} places, ${guide.noted} with notes, from ${guide.rows[0].name} (${guide.rows[0].score.toFixed(1)}) down.`;
     return {
-      meta: foodMeta({ title: `${title} | ${personalInfo.name}`, description, url, og: guide.og, image: guide.image, type: "article" }),
+      meta: foodMeta({ title: `${title}`, description, url, og: guide.og, image: guide.image, type: "article" }),
       links: [{ rel: "canonical", href: url }],
       scripts: [
         // Prerendered HTML is the unfiltered list. When the URL carries filters, hide the

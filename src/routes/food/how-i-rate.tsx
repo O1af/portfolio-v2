@@ -17,7 +17,7 @@ export const Route = createFileRoute("/food/how-i-rate")({
     const url = foodUrl("/how-i-rate");
     const description = `How I score the ${stats.places} places I've rated: essentially opportunity cost, a mix of taste, price and value with a little atmosphere.`;
     return {
-      meta: foodMeta({ title: `How I rate food | ${personalInfo.name}`, description, url, type: "article" }),
+      meta: foodMeta({ title: `How I rate food`, description, url, type: "article" }),
       links: [{ rel: "canonical", href: url }],
       scripts: [
         jsonLd({ "@context": "https://schema.org", "@type": "ProfilePage", url, description, mainEntity: author }),

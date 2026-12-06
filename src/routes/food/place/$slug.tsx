@@ -1,7 +1,6 @@
 import { createFileRoute, Link, notFound } from "@tanstack/react-router";
 import * as stylex from "@stylexjs/stylex";
 import { useEffect, useState } from "react";
-import { personalInfo } from "@/components/Info";
 import { Crumbs, FoodMain, crumbStyles } from "@/components/food/layout";
 import { Lightbox } from "@/components/food/Lightbox";
 import type { PlaceView } from "@/lib/food";
@@ -21,7 +20,7 @@ import {
   placeLocation,
   placeType,
   recommendationMailto,
-  titleKind,
+  placeTitle,
 } from "@/lib/food-format";
 import { breadcrumbs, foodMeta, foodUrl, guideUrl, placeSchema, placeUrl } from "@/lib/food-seo";
 import { jsonLd } from "@/lib/seo";
@@ -37,9 +36,6 @@ export const Route = createFileRoute("/food/place/$slug")({
   head: ({ loaderData: place }) => {
     if (!place) return {};
     const url = placeUrl(place.slug);
-    const town = cityName(place.city);
-    // "Eat Thai Ann Arbor", not "Eat Thai Ann Arbor, Ann Arbor".
-    const named = place.name.toLowerCase().includes(town.toLowerCase()) ? place.name : `${place.name}, ${town}`;
     const description = placeDescription(place);
     const crumbs = [
       place.region.hasPage
@@ -51,7 +47,7 @@ export const Route = createFileRoute("/food/place/$slug")({
     return {
       meta: [
         ...foodMeta({
-          title: `${named}: ${titleKind(place.category, place.kind)} review (${formatScore(place.score)}/10) | ${personalInfo.name}`,
+          title: placeTitle(place.name, place.city, place.neighborhood),
           description,
           url,
           og: place.og,

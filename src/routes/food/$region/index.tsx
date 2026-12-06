@@ -1,6 +1,5 @@
 import { createFileRoute, Link, notFound } from "@tanstack/react-router";
 import * as stylex from "@stylexjs/stylex";
-import { personalInfo } from "@/components/Info";
 import { Crumbs, FoodMain, GuideList, Lead, PageTitle, SectionHeading, crumbStyles } from "@/components/food/layout";
 import { PlaceRows } from "@/components/food/PlaceRows";
 import { getRegion } from "@/lib/food-api";
@@ -22,7 +21,7 @@ export const Route = createFileRoute("/food/$region/")({
     const guideNames = region.guides.map((g) => g.label.toLowerCase()).join(", ");
     const description = `The ${region.count} places I've rated in ${region.phrase}, ranked: ${guideNames}. Scores, notes and photos from every visit.`;
     return {
-      meta: foodMeta({ title: `Where to eat in ${region.phrase}: ${region.count} places, ranked | ${personalInfo.name}`, description, url, og: region.og }),
+      meta: foodMeta({ title: `Where to eat in ${region.phrase}: ${region.count} places, ranked`, description, url, og: region.og }),
       links: [{ rel: "canonical", href: url }],
       scripts: [
         jsonLd({ ...itemList(`Top rated in ${region.phrase}`, url, region.top), description }),
