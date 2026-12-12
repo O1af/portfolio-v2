@@ -70,7 +70,7 @@ export const Route = createFileRoute("/food/place/$slug")({
 });
 
 /**
- * Search snippet: what and where first, then what to order and the start of my note.
+ * Only explicitly recommended dishes belong in the search snippet.
  * The page itself shows the note word for word.
  */
 function placeDescription(place: PlaceView) {
@@ -81,13 +81,10 @@ function placeDescription(place: PlaceView) {
   const rank = place.guide
     ? ` (#${place.guide.rank} of ${place.guide.total} in my ${place.region.name} ${lowerLabel(place.guide.label)} guide)`
     : "";
-  const order = [...place.dishes]
-    .sort((a, b) => Number(Boolean(b.mustOrder)) - Number(Boolean(a.mustOrder)))
-    .slice(0, 2)
-    .map((d) => d.name);
-  const facts = `${kind.charAt(0).toUpperCase()}${kind.slice(1)} in ${where}, rated ${formatScore(place.score)}/10${rank}.${
-    order.length ? ` Order: ${order.join(" and ")}.` : ""
-  }`;
+  // Dish tags can also describe things I disliked or non-food details.
+  const picks = place.dishes.filter((dish) => dish.mustOrder).slice(0, 2).map((dish) => dish.name);
+  const recommendation = picks.length ? ` Try ${picks.join(" and ")}.` : "";
+  const facts = `${kind.charAt(0).toUpperCase()}${kind.slice(1)} in ${where}, rated ${formatScore(place.score)}/10${rank}.${recommendation}`;
   return place.note ? `${facts} “${truncate(place.note, Math.max(60, 200 - facts.length))}”` : facts;
 }
 
@@ -207,11 +204,12 @@ function PlacePage() {
           <h2 {...stylex.props(styles.h2)}>Links</h2>
           <div {...stylex.props(styles.links)}>
             {place.website && (
-              <a href={place.website} target="_blank" rel="noopener noreferrer" {...stylex.props(styles.linkRow)}>
+              <a data-analytics="restaurant_website_click" href={place.website} target="_blank" rel="noopener noreferrer" {...stylex.props(styles.linkRow)}>
                 Website <span {...stylex.props(styles.linkMeta)}>{displayDomain(place.website)}</span>
               </a>
             )}
             <a
+              data-analytics="directions_click"
               href={directionsUrl(place.name, place.placeId, place.lat, place.lng)}
               target="_blank"
               rel="noopener noreferrer"
@@ -303,6 +301,7 @@ function Photos({ photos, name, dishes }: { photos: Photo[]; name: string; dishe
             <figure key={photo.id} {...stylex.props(styles.figure, wide && styles.wide)}>
               <button
                 type="button"
+                data-analytics="photo_open"
                 onClick={() => setOpen(i)}
                 aria-label={`Open photo${photo.caption ? `: ${photo.caption}` : ""}`}
                 {...stylex.props(styles.tile)}

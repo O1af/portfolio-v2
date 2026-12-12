@@ -8,7 +8,7 @@ import "./lib/food";
 import { analyticsProxy } from "./lib/analytics-proxy";
 
 export default {
-  fetch(request: Request) {
-    return analyticsProxy(request) ?? handler.fetch(request);
+  fetch(request: Request, env?: { UMAMI_PROXY_SECRET?: string }) {
+    return analyticsProxy(request, env?.UMAMI_PROXY_SECRET) ?? handler.fetch(request);
   },
 };

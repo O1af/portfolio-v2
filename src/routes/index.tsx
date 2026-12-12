@@ -1,4 +1,4 @@
-import { createFileRoute } from "@tanstack/react-router";
+import { createFileRoute, Link } from "@tanstack/react-router";
 import * as stylex from "@stylexjs/stylex";
 import { MotionConfig } from "motion/react";
 import { lazy, Suspense, useEffect } from "react";
@@ -106,6 +106,15 @@ function App() {
           <Suspense fallback={null}>
             <Education />
           </Suspense>
+          <section id="selected-work" {...stylex.props(styles.writing)}>
+            <h2 {...stylex.props(styles.writingTitle)}>Selected work</h2>
+            <Link to="/blog/$slug" params={{ slug: "your-inference-provider-sucks-at-caching" }} {...stylex.props(styles.project)}>
+              Why the same coding session cost $0.13 on one provider and $2.30 on another
+            </Link>
+            <Link to="/blog/$slug" params={{ slug: "hops-pipeline-simulator" }} {...stylex.props(styles.project)}>
+              HOPS — Simulating LLM training on mixed GPUs
+            </Link>
+          </section>
           <Suspense fallback={null}>
             <Bookshelf />
           </Suspense>
@@ -120,6 +129,26 @@ const styles = stylex.create({
   main: {
     minHeight: "100vh",
     padding: "8rem 1.5rem 4.5rem",
+  },
+  writing: {
+    display: "grid",
+    gap: "0.625rem",
+    marginTop: "3.5rem",
+    scrollMarginTop: "6rem",
+    justifyItems: "start",
+  },
+  writingTitle: {
+    fontSize: "15px",
+    fontWeight: 600,
+    letterSpacing: "-0.025em",
+  },
+  project: {
+    fontSize: "14px",
+    lineHeight: 1.5,
+    color: { default: "var(--muted-foreground)", ":hover": "var(--foreground)" },
+    textDecorationLine: "underline",
+    textDecorationColor: { default: "var(--border)", ":hover": "currentColor" },
+    textUnderlineOffset: "0.22em",
   },
   content: {
     maxWidth: "42rem",

@@ -30,9 +30,9 @@ export const Route = createFileRoute("/food/$region/$guide")({
     const count = guide.rows.length;
     const year = guide.updated?.slice(0, 4);
     const title = guide.custom ? guide.title : `${guide.title}${year ? ` (${year})` : ""}: ${count} places, ranked`;
-    const description = guide.custom
+    const description = guide.answer ?? (guide.custom
       ? guide.description
-      : `${guide.description} ${count} places, ${guide.noted} with notes, from ${guide.rows[0].name} (${guide.rows[0].score.toFixed(1)}) down.`;
+      : `${guide.description} ${count} places, ${guide.noted} with notes, from ${guide.rows[0].name} (${guide.rows[0].score.toFixed(1)}) down.`);
     return {
       meta: foodMeta({ title: `${title}`, description, url, og: guide.og, image: guide.image, type: "article" }),
       links: [{ rel: "canonical", href: url }],

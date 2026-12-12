@@ -1,53 +1,12 @@
-import { HeadContent, Scripts, createRootRoute } from "@tanstack/react-router";
+import { useEffect } from "react";
+import { analyticsInitScript, observePage } from "@/lib/analytics";
+import { HeadContent, Scripts, createRootRoute, useLocation } from "@tanstack/react-router";
 import * as stylex from "@stylexjs/stylex";
 import { ThemeProvider, themeInitScript } from "@/components/theme/ThemeProvider";
 import { siteUrl, personalInfo, siteMetadata, socialUrls } from "@/components/Info";
 import { jsonLd } from "@/lib/seo";
 
 import appCss from "../styles.css?url";
-
-const analyticsInitScript = `(() => {
-  const scriptSrc = "/x.js"; // proxied to Umami by src/lib/analytics-proxy.ts
-  const websiteId = "678d097c-e83c-4f9f-940d-e47bbd679f5e";
-
-  // Skip automated browsers: ones that say so, and headless Chrome posing as an
-  // Android phone with an iPhone-sized screen (DevTools' default mobile emulation).
-  const isAutomated =
-    navigator.webdriver ||
-    /HeadlessChrome/.test(navigator.userAgent) ||
-    (/Android/.test(navigator.userAgent) && screen.width === 375 && screen.height === 812);
-  if (isAutomated) {
-    return;
-  }
-
-  const loadAnalytics = () => {
-    if (document.querySelector('script[src="' + scriptSrc + '"]')) {
-      return;
-    }
-
-    const script = document.createElement("script");
-    script.defer = true;
-    script.src = scriptSrc;
-    script.dataset.websiteId = websiteId;
-    document.head.appendChild(script);
-  };
-
-  const scheduleLoad = () => {
-    if ("requestIdleCallback" in window) {
-      window.requestIdleCallback(loadAnalytics, { timeout: 2000 });
-      return;
-    }
-
-    window.setTimeout(loadAnalytics, 1500);
-  };
-
-  if (document.readyState === "complete") {
-    scheduleLoad();
-    return;
-  }
-
-  window.addEventListener("load", scheduleLoad, { once: true });
-})();`;
 
 export const Route = createRootRoute({
   head: () => ({
@@ -89,6 +48,12 @@ export const Route = createRootRoute({
   shellComponent: RootDocument,
 });
 
+function Analytics() {
+  const path = useLocation({ select: (location) => location.pathname });
+  useEffect(() => observePage(path), [path]);
+  return null;
+}
+
 function RootDocument({ children }: { children: React.ReactNode }) {
   return (
     <html lang="en" suppressHydrationWarning>
@@ -107,6 +72,7 @@ function RootDocument({ children }: { children: React.ReactNode }) {
         <ThemeProvider>
           <div {...stylex.props(styles.page)}>{children}</div>
         </ThemeProvider>
+        <Analytics />
         <Scripts />
       </body>
     </html>

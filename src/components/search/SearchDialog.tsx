@@ -21,6 +21,7 @@ import {
   Linkedin,
   Mail,
   Search,
+  Shield,
   Utensils,
 } from "lucide-react";
 
@@ -36,6 +37,7 @@ import {
   CommandList,
   CommandShortcut,
 } from "@/components/ui/command";
+import { toggleAnalytics, track } from "@/lib/analytics";
 import { scrollToHashTarget } from "@/lib/hash-scroll";
 import type { SearchItem } from "@/components/search/search-index";
 import { getFoodSearch } from "@/lib/food-api";
@@ -43,6 +45,7 @@ import { getFoodSearch } from "@/lib/food-api";
 
 function itemIcon(item: SearchItem) {
   if (item.type === "action") {
+    if (item.action === "analytics") return Shield;
     if (item.action === "email") return Mail;
     if (item.action === "github") return Github;
     return Linkedin;
@@ -160,6 +163,12 @@ export default function SearchDialog({
 
   const runAction = (item: SearchItem) => {
     if (item.type === "action") {
+      if (item.action === "analytics") {
+        onOpenChange(false);
+        toggleAnalytics();
+        return;
+      }
+      track(`${item.action}_click`);
       if (item.action === "email") {
         window.location.href = `mailto:${personalInfo.email}`;
       } else if (item.action === "github") {

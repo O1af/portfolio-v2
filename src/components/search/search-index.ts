@@ -1,3 +1,4 @@
+import { analyticsDisabled } from "@/lib/analytics";
 import { allPosts } from "content-collections";
 import {
   education,
@@ -21,7 +22,7 @@ export type SearchItem = {
 } & (
   | {
       type: "action";
-      action: "email" | "github" | "linkedin";
+      action: "email" | "github" | "linkedin" | "analytics";
     }
   | {
       type: "route";
@@ -177,6 +178,16 @@ function buildMatchPreview(item: SearchItem, query: string): string | undefined 
 
 export function buildSearchIndex(): SearchItem[] {
   const actionItems: SearchItem[] = [
+    {
+      id: "action-analytics",
+      type: "action",
+      action: "analytics",
+      title: analyticsDisabled() ? "Enable analytics in this browser" : "Disable analytics in this browser",
+      subtitle: "Saves your preference on this device and reloads this page",
+      keywords: ["analytics", "privacy", "tracking", "umami", "opt out"],
+      group: "Actions",
+      priority: 10,
+    },
     {
       id: "action-email",
       type: "action",

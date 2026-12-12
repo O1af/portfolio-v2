@@ -1,92 +1,153 @@
-// First-party proxy for the self-hosted Umami instance. The tracker is served from
-// /x.js (always the latest build, cached briefly) and posts to /d, which forwards to
-// Umami with the visitor's IP and location, except for traffic from data centres.
-// Real people browse from home, mobile and office networks; the scrapers inflating
-// the stats run on cloud servers, whatever browser and screen they claim to have.
+import { z } from "zod";
+import { ACTIONS, SITE_HOST, WEBSITE_ID } from "./analytics-config";
 
 const UMAMI = "https://olaf-mv3.vercel.app";
-export const TRACKER_PATH = "/x.js";
-export const COLLECT_PATH = "/d";
+const TRACKER = "/x.js";
+const COLLECT = "/d";
+const MAX_BYTES = 16_384;
+const hosts = new Set([SITE_HOST, `www.${SITE_HOST}`]);
 
-// Cloud and hosting networks (ASNs), plus a name check for the long tail. Deliberately
-// not listed: the Cloudflare, Akamai CDN and Fastly networks that carry iCloud Private Relay
-// and WARP users.
-const HOSTING_ASNS = new Set([
-  16509, 14618, 8987, // Amazon
-  15169, 396982, 19527, // Google Cloud
-  8075, 8068, // Microsoft Azure
-  14061, // DigitalOcean
-  24940, 213230, // Hetzner
-  16276, // OVH
-  63949, // Akamai (Linode)
-  20473, // Vultr
-  31898, // Oracle Cloud
-  45102, 37963, // Alibaba
-  132203, 45090, // Tencent
-  51167, // Contabo
-  12876, // Scaleway
-  60781, 28753, // Leaseweb
-  9009, // M247
-  212238, 60068, // Datacamp / CDN77
-  8560, // IONOS
-  47583, // Hostinger
-  36352, // ColoCrossing
-  62240, // Clouvider
-  197540, // netcup
-  136907, // Huawei Cloud
-]);
-const HOSTING_NAME = /hosting|data ?cent(er|re)|\bvps\b/i;
+// Build a fresh event. Never forward client-supplied identity, timestamps,
+// device overrides, arbitrary event data or untrusted forwarding headers.
+const schema = z.object({
+  type: z.literal("event"),
+  payload: z.object({
+    website: z.literal(WEBSITE_ID),
+    hostname: z.string(),
+    url: z.string().min(1),
+    referrer: z.string().optional(),
+    language: z.string().optional(),
+    screen: z.string().optional(),
+    title: z.string().optional(),
+    name: z.enum(ACTIONS).optional(),
+  }),
+});
 
-type CfProps = { asn?: number; asOrganization?: string; country?: string; regionCode?: string; city?: string };
+async function readEvent(request: Request) {
+  if (!request.body || Number(request.headers.get("content-length")) > MAX_BYTES) return;
+  const reader = request.body.getReader();
+  const decoder = new TextDecoder();
+  let bytes = 0;
+  let body = "";
+  for (;;) {
+    const { value, done } = await reader.read();
+    if (done) break;
+    bytes += value.byteLength;
+    if (bytes > MAX_BYTES) {
+      await reader.cancel();
+      return;
+    }
+    body += decoder.decode(value, { stream: true });
+  }
+  return schema.safeParse(JSON.parse(body + decoder.decode())).data;
+}
 
-const isDataCentre = (cf: CfProps) =>
-  (cf.asn !== undefined && HOSTING_ASNS.has(cf.asn)) || HOSTING_NAME.test(cf.asOrganization ?? "");
+type Outcome = "accepted" | "filtered" | "invalid" | "failed";
 
-async function collect(request: Request): Promise<Response> {
-  const cf = (request.cf ?? {}) as CfProps;
-  if (isDataCentre(cf)) {
-    console.log("analytics: dropped data-centre hit", { asn: cf.asn, org: cf.asOrganization, country: cf.country });
-    // Answer like Umami does, so nothing looks different to the sender.
-    return Response.json({});
+function count(outcome: Outcome, reason: string, status?: number) {
+  // Workers Logs can count these by outcome/reason. No IPs, paths, or event bodies.
+  const entry = { component: "portfolio-analytics", outcome, reason, status };
+  if (outcome === "failed") console.error(entry);
+  else console.log(entry);
+}
+
+function skip(reason: string, outcome: "filtered" | "invalid" = "invalid") {
+  count(outcome, reason);
+  return Response.json({});
+}
+
+async function collect(request: Request, url: URL, secret?: string) {
+  const cf = request.cf as IncomingRequestCfProperties | undefined;
+  // Only explicit, verified automation. Missing metadata, hosting networks,
+  // VPNs, user agents, device geometry and engagement are never grounds to drop.
+  if (cf?.botManagement?.verifiedBot === true) return skip("verified_bot", "filtered");
+
+  const origin = request.headers.get("origin");
+  if (origin && origin !== "null" && origin !== url.origin) return skip("origin");
+  if (request.headers.get("content-type")?.split(";")[0].trim().toLowerCase() !== "application/json") {
+    return skip("content_type");
   }
 
-  // Cloudflare strips its own client-IP and location headers from a Worker's outbound
-  // requests, so pass them as Umami's x-umami-client-* headers (trusted via
-  // TRUST_CLIENT_HEADERS on the Umami deployment).
-  const headers = new Headers({
-    "content-type": "application/json",
-    "user-agent": request.headers.get("user-agent") ?? "",
-    "x-umami-client-ip": request.headers.get("cf-connecting-ip") ?? "",
-    "x-umami-client-country": cf.country ?? "",
-    "x-umami-client-region": cf.regionCode ?? "",
-    "x-umami-client-city": encodeURIComponent(cf.city ?? ""),
-  });
-  for (const name of ["accept-language", "x-umami-cache"]) {
+  let event;
+  try {
+    event = await readEvent(request);
+    if (!event || event.payload.hostname !== url.hostname) return skip("payload");
+    const page = new URL(event.payload.url, url);
+    if (page.origin !== url.origin) return skip("url");
+    if (page.pathname === "/proxy-test") return skip("test", "filtered");
+  } catch {
+    return skip("malformed");
+  }
+
+  const headers = new Headers({ "content-type": "application/json" });
+  if (secret) headers.set("x-portfolio-proxy", secret);
+  for (const name of ["accept-language", "user-agent", "x-umami-cache"]) {
     const value = request.headers.get(name);
     if (value) headers.set(name, value);
   }
+  const ip = request.headers.get("cf-connecting-ip");
+  if (ip) headers.set("x-umami-client-ip", ip);
+  if (cf?.country) headers.set("x-umami-client-country", cf.country);
+  if (cf?.regionCode) headers.set("x-umami-client-region", cf.regionCode);
+  if (cf?.city) headers.set("x-umami-client-city", encodeURIComponent(cf.city));
 
-  const upstream = await fetch(UMAMI + COLLECT_PATH, { method: "POST", headers, body: request.body });
+  const upstream = await fetch(UMAMI + COLLECT, {
+    method: "POST",
+    headers,
+    body: JSON.stringify(event),
+    redirect: "error",
+    signal: AbortSignal.timeout(5000),
+  });
+  if (!upstream.ok) return failed("collector_http", upstream.status);
+  const result = await upstream.json<{ cache?: string; beep?: string }>();
+  if (result?.beep === "boop") return skip("umami_bot", "filtered");
+  if (typeof result?.cache !== "string" || !result.cache) return failed("collector_response");
+  count("accepted", event.payload.name ?? "pageview");
+  return Response.json({ cache: result.cache });
+}
+
+function failed(reason: string, status?: number) {
+  count("failed", reason, status);
+  return new Response(null, { status: 502, headers: { "cache-control": "no-store" } });
+}
+
+async function tracker() {
+  const upstream = await fetch(UMAMI + TRACKER, {
+    cf: { cacheTtlByStatus: { "200-299": 3600, "300-599": 0 }, cacheEverything: true },
+    signal: AbortSignal.timeout(5000),
+  });
+  if (!upstream.ok || !/javascript|ecmascript/i.test(upstream.headers.get("content-type") ?? "")) {
+    return failed("tracker_response", upstream.status);
+  }
   return new Response(upstream.body, {
-    status: upstream.status,
-    headers: { "content-type": upstream.headers.get("content-type") ?? "application/json" },
+    headers: { "content-type": "application/javascript; charset=utf-8", "cache-control": "public, max-age=3600" },
   });
 }
 
-async function tracker(): Promise<Response> {
-  const upstream = await fetch(UMAMI + TRACKER_PATH, { cf: { cacheTtl: 3600, cacheEverything: true } });
-  return new Response(upstream.body, {
-    status: upstream.status,
-    headers: {
-      "content-type": "application/javascript; charset=utf-8",
-      "cache-control": "public, max-age=3600",
-    },
+// Health check without a synthetic pageview or visitor.
+async function checkCollector(secret?: string) {
+  if (!secret) return failed("binding_missing");
+  const response = await fetch(UMAMI + COLLECT, {
+    method: "HEAD",
+    headers: { "x-portfolio-proxy": secret },
+    redirect: "error",
+    signal: AbortSignal.timeout(5000),
   });
+  if (response.status !== 204) return failed("collector_check", response.status);
+  return new Response(null, { status: 204, headers: { "cache-control": "no-store" } });
 }
 
-/** Handles the analytics paths; returns undefined for everything else. */
-export function analyticsProxy(request: Request): Promise<Response> | undefined {
-  const { pathname } = new URL(request.url);
-  if (pathname === COLLECT_PATH && request.method === "POST") return collect(request);
-  if (pathname === TRACKER_PATH && request.method === "GET") return tracker();
+/** The proxy never handles page requests. All checks are local to the two analytics endpoints. */
+export function analyticsProxy(request: Request, secret?: string): Promise<Response> | undefined {
+  const url = new URL(request.url);
+  const script = url.pathname === TRACKER && request.method === "GET";
+  const check = url.pathname === COLLECT && request.method === "HEAD";
+  if (!script && !check && !(url.pathname === COLLECT && request.method === "POST")) return;
+  if (url.protocol !== "https:" || url.port || !hosts.has(url.hostname)) {
+    return Promise.resolve(new Response(null, { status: 204 }));
+  }
+  if (check) return checkCollector(secret).catch(() => failed("collector_check"));
+  return (script ? tracker() : collect(request, url, secret)).catch(() =>
+    failed(script ? "tracker_unavailable" : "collector_unavailable")
+  );
 }
