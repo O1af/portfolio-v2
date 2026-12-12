@@ -91,11 +91,12 @@ async function collect(request: Request, url: URL, secret?: string) {
   if (cf?.regionCode) headers.set("x-umami-client-region", cf.regionCode);
   if (cf?.city) headers.set("x-umami-client-city", encodeURIComponent(cf.city));
 
+  // Workers only support manual or follow. Never follow redirects with the credential.
   const upstream = await fetch(UMAMI + COLLECT, {
     method: "POST",
     headers,
     body: JSON.stringify(event),
-    redirect: "error",
+    redirect: "manual",
     signal: AbortSignal.timeout(5000),
   });
   if (!upstream.ok) return failed("collector_http", upstream.status);
@@ -130,7 +131,7 @@ async function checkCollector(secret?: string) {
   const response = await fetch(UMAMI + COLLECT, {
     method: "HEAD",
     headers: { "x-portfolio-proxy": secret },
-    redirect: "error",
+    redirect: "manual",
     signal: AbortSignal.timeout(5000),
   });
   if (response.status !== 204) return failed("collector_check", response.status);

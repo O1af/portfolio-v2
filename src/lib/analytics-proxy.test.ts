@@ -89,3 +89,11 @@ it("can check proxy authentication without sending a tracking event", async () =
   expect(upstream.mock.calls[0][1]?.method).toBe("HEAD");
   expect(upstream.mock.calls[0][1]?.body).toBeUndefined();
 });
+
+it("never follows redirects with the Worker credential", async () => {
+  upstream.mockImplementation(async () => Response.redirect("https://example.org/", 307));
+  expect((await send()).status).toBe(502);
+  const check = await analyticsProxy(new Request(origin + "/d", { method: "HEAD" }), "test");
+  expect(check?.status).toBe(502);
+  expect(upstream.mock.calls.map(([, init]) => init?.redirect)).toEqual(["manual", "manual"]);
+});
