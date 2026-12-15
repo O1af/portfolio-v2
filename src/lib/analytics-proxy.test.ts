@@ -45,6 +45,54 @@ it("excludes confirmed bots from analytics only", async () => {
   expect(upstream).not.toHaveBeenCalled();
 });
 
+it.each(["Search Engine Crawler", "Page Preview", "AI Crawler"])(
+  "uses Cloudflare's %s category without a botManagement object",
+  async verifiedBotCategory => {
+    const cf = { verifiedBotCategory };
+    await send({}, cf, { "user-agent": "Mozilla/5.0 Chrome/158.0 Mobile Safari/537.36" });
+    expect(console.log).toHaveBeenCalledWith(expect.objectContaining({
+      outcome: "filtered", reason: "verified_category",
+    }));
+    expect(upstream).not.toHaveBeenCalled();
+    expect(analyticsProxy(Object.assign(new Request(origin + "/food/place/example"), { cf }))).toBeUndefined();
+  },
+);
+
+it.each([
+  "Mozilla/5.0 (Linux; Android 6.0.1; Nexus 5X) Chrome/158 Mobile Safari/537.36 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)",
+  "Mozilla/5.0 (Windows NT 10.0) Chrome/145 Safari/537.36 (compatible; meta-webindexer/1.1 (+https://developers.facebook.com/))",
+  "Mozilla/5.0 (Macintosh) Chrome/145 (compatible; Meta-ExternalAgent/1.1)",
+  "Mozilla/5.0 (KHTML, like Gecko; compatible; bingbot/2.0; +http://www.bing.com/bingbot.htm)",
+  "Mozilla/5.0 (compatible; Baiduspider-render/2.0; +http://www.baidu.com/search/spider.html)",
+  "DuckDuckBot/1.0; (+http://duckduckgo.com/duckduckbot.html)",
+])("skips pageviews and actions for an explicit crawler product %s", async agent => {
+  const headers = { "user-agent": agent };
+  expect(await (await send({}, {}, headers)).json()).toEqual({});
+  await send({ name: "engaged" }, {}, headers);
+  expect(upstream).not.toHaveBeenCalled();
+  expect(console.log).toHaveBeenCalledWith(expect.objectContaining({
+    outcome: "filtered", reason: "crawler_product",
+  }));
+  expect(analyticsProxy(new Request(origin + "/blog/hops-pipeline-simulator", { headers }))).toBeUndefined();
+  expect(analyticsProxy(new Request(origin + "/robots.txt", { headers }))).toBeUndefined();
+});
+
+it.each([
+  "Mozilla/5.0 (Linux; Android 6.0.1; Nexus 5X) Chrome/158 Mobile Safari/537.36",
+  "Mozilla/5.0 (iPhone) CriOS/159.0 Mobile Safari/604.1",
+  "Mozilla/5.0 (Windows NT 10.0) Chrome/145 Safari/537.36",
+  "Mozilla/5.0 [FBAN/FB4A;FBAV/500] Instagram 350.0",
+  "Mozilla/5.0 (compatible; NotGooglebot/2.1; LinkedInBotanist/1.0)",
+  "Mozilla/5.0 HeadlessChrome/158.0",
+  "",
+])("keeps ambiguous browsers and lookalike names %s", async agent => {
+  const res = await send({ referrer: "https://example.org/Googlebot/2.1" },
+    { verifiedBotCategory: "Other", asn: 15169, botManagement: { score: 1 } },
+    { "user-agent": agent, "verifiedBotCategory": "Search Engine Crawler" });
+  expect(await res.json()).toEqual({ cache: "ok" });
+  expect(upstream).toHaveBeenCalledOnce();
+});
+
 it("rebuilds identity and permits only supported fields", async () => {
   await send({ ip: "bogus", name: "photo_open", userAgent: "bogus", data: { private: 1 } },
     { country: "US", city: "Montréal" },

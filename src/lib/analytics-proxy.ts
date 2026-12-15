@@ -7,6 +7,30 @@ const COLLECT = "/d";
 const MAX_BYTES = 16_384;
 const hosts = new Set([SITE_HOST, `www.${SITE_HOST}`]);
 
+// Cloudflare can provide a category even when botManagement is unavailable.
+// Only match known automated uses. A missing or unfamiliar category is inconclusive.
+const automatedCategories = new Set([
+  "Search Engine Crawler", "Search Engine Optimization", "Search", "SEO",
+  "AI Crawler", "AI Search", "Training", "Archiver", "Feed Fetcher",
+  "Page Preview", "Social / Link Preview", "Monitoring & Analytics", "Monitoring & Operations",
+]);
+
+// Some crawlers render JavaScript while presenting as mobile or desktop Chrome.
+// Match a whole, explicit crawler product token, never the browser or device.
+const crawlerProducts = new Set([
+  "googlebot", "googlebot-image", "googlebot-news", "googlebot-video",
+  "bingbot", "duckduckbot", "baiduspider", "baiduspider-render", "applebot", "yandexbot",
+  "meta-webindexer", "meta-externalagent", "facebookexternalhit", "twitterbot", "linkedinbot",
+  "gptbot", "oai-searchbot", "claudebot", "ahrefsbot", "semrushbot",
+]);
+
+function identifiesAsCrawler(agent: string) {
+  return agent.toLowerCase().split(/[\s();]+/).some(token => {
+    const product = token.replace(/\/\d[\w.-]*$/, "");
+    return crawlerProducts.has(product);
+  });
+}
+
 // Build a fresh event. Never forward client-supplied identity, timestamps,
 // device overrides, arbitrary event data or untrusted forwarding headers.
 const schema = z.object({
@@ -58,9 +82,14 @@ function skip(reason: string, outcome: "filtered" | "invalid" = "invalid") {
 
 async function collect(request: Request, url: URL, secret?: string) {
   const cf = request.cf as IncomingRequestCfProperties | undefined;
-  // Only explicit, verified automation. Missing metadata, hosting networks,
-  // VPNs, user agents, device geometry and engagement are never grounds to drop.
   if (cf?.botManagement?.verifiedBot === true) return skip("verified_bot", "filtered");
+  const category = cf?.verifiedBotCategory;
+  if (typeof category === "string" && automatedCategories.has(category)) {
+    return skip("verified_category", "filtered");
+  }
+  if (identifiesAsCrawler(request.headers.get("user-agent") ?? "")) {
+    return skip("crawler_product", "filtered");
+  }
 
   const origin = request.headers.get("origin");
   if (origin && origin !== "null" && origin !== url.origin) return skip("origin");
