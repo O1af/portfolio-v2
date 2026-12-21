@@ -99,33 +99,6 @@ export const experiences: Experience[] = [
     description:
       "Taught core OS concepts to 300+ students",
   },
-  {
-    title: "Software Engineer Intern",
-    company: "MeetYourClass",
-    logo: "/logo/meetyourclass.jpeg",
-    period: "May 2024 - Aug 2024",
-    location: "Ann Arbor, MI",
-    description:
-      "Connecting Classmates",
-    link: "https://www.meetyourclass.com/",
-  },
-  {
-    title: "Research Project Lead",
-    company: "University of Michigan",
-    logo: "/logo/umich.jpeg",
-    period: "Apr 2023 - Aug 2024",
-    location: "Ann Arbor, MI",
-    description: "Air Quality Monitoring",
-  },
-  {
-    title: "Software Engineer Intern",
-    company: "Infinite Degrees",
-    logo: "/logo/idx.jpeg",
-    period: "Aug 2022 - Dec 2022",
-    location: "Ann Arbor, MI",
-    description:
-      "Scraping",
-  },
 ];
 
 export const education: Education[] = [
