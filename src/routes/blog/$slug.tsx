@@ -1,7 +1,7 @@
 import { createFileRoute, Link, notFound } from "@tanstack/react-router";
 import * as stylex from "@stylexjs/stylex";
 import { motion, MotionConfig } from "motion/react";
-import { coverSources } from "@/lib/covers";
+import { coverSources, socialCover } from "@/lib/covers";
 import { Header } from "@/components/layout/Header";
 import { Footer } from "@/components/layout/Footer";
 import { ScrollProgress } from "@/components/ui/scroll-progress";
@@ -26,7 +26,7 @@ export const Route = createFileRoute("/blog/$slug")({
     const { readingMinutes } = post;
     const postUrl = `${siteUrl}/blog/${post.slug}`;
     const imageUrl = post.image
-      ? `${siteUrl}${post.image}`
+      ? `${siteUrl}${socialCover(post.image)}`
       : `${siteUrl}${personalInfo.profileImage}`;
 
     return {
