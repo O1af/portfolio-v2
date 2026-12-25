@@ -30,10 +30,12 @@ jobs:
 
       - run: pnpm seo:generate
 
-      - name: Test IndexNow and food import
-        run: node --test scripts/indexnow.test.mjs scripts/food-import.test.mjs
-
       - run: pnpm build
+
+      # After the build, which generates the route tree and content types.
+      - run: pnpm typecheck
+
+      - run: pnpm test
 
       # Must run before deploy: it reads the live site's fingerprints as the baseline.
       - name: Prepare IndexNow content fingerprints
