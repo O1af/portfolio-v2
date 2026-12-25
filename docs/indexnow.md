@@ -14,8 +14,8 @@ canonical, indexable sitemap pages are eligible; image-host URLs and filtered
 views are excluded. A changed place can also change the fingerprint of its
 parent guides, so those are automatically included.
 
-`node scripts/indexnow.mjs submit` checks the production key and sitemap, then
-notifies added, changed and removed URLs in batches of at most 10,000. HTTP
+`node scripts/indexnow.mjs submit` waits up to a minute for the production key
+and sitemap to match the build, then notifies added, changed and removed URLs in batches of at most 10,000. HTTP
 200 means received; 202 means received with key validation pending. Neither
 guarantees crawling, indexing or ranking.
 

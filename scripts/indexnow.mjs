@@ -110,7 +110,28 @@ async function liveBaseline(host) {
   return response.json();
 }
 
-export async function submitBatch(payload, fetcher = fetch, pause = (ms) => new Promise((resolve) => setTimeout(resolve, ms))) {
+const sleep = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
+
+/** Waits (up to a minute) for a new deployment to reach the edge: its key and sitemap must be the ones served. */
+export async function waitUntilLive({ host, keyLocation, key, sitemapHash }, fetcher = fetch, pause = sleep) {
+  const read = async (url) => {
+    const response = await fetcher(`${url}?indexnow=${Date.now()}`, { cache: "no-store", signal: AbortSignal.timeout(30000) });
+    return response.ok ? response.text() : undefined;
+  };
+  const problem = async () => {
+    const [liveKey, sitemap] = await Promise.all([read(keyLocation), read(`https://${host}/sitemap.xml`)]);
+    if (liveKey?.trim() !== key) return "Production IndexNow key verification failed.";
+    if (sitemap === undefined || digest(sitemap) !== sitemapHash) return "Production sitemap does not match this build.";
+  };
+  for (let attempt = 1; ; attempt++) {
+    const message = await problem().catch((error) => `Could not reach production: ${error.message}`);
+    if (!message) return;
+    if (attempt === 12) throw new Error(message);
+    await pause(5000);
+  }
+}
+
+export async function submitBatch(payload, fetcher = fetch, pause = sleep) {
   for (let attempt = 0; attempt < 3; attempt++) {
     let response;
     try {
@@ -147,20 +168,10 @@ async function submit() {
     if (error.code !== "ENOENT") throw error;
   }
   const urls = changedUrls(current, previous);
-  // Ensure the production deployment is live before notifying. Its fingerprints are
-  // the next baseline, so a failed notification isn't retried; the sitemap still
-  // carries those changes to crawlers.
+  // Its fingerprints are the next baseline, so a failed notification isn't retried;
+  // the sitemap still carries those changes to crawlers.
   const keyLocation = `https://${host}/${key}.txt`;
-  const keyResponse = await fetch(keyLocation, { cache: "no-store", signal: AbortSignal.timeout(30000) });
-  if (!keyResponse.ok || (await keyResponse.text()).trim() !== key) {
-    throw new Error("Production IndexNow key verification failed.");
-  }
-  const sitemapResponse = await fetch(`https://${host}/sitemap.xml?indexnow=${process.env.GITHUB_SHA ?? Date.now()}`, {
-    cache: "no-store", signal: AbortSignal.timeout(30000),
-  });
-  if (!sitemapResponse.ok || digest(await sitemapResponse.text()) !== current.sitemapHash) {
-    throw new Error("Production sitemap does not match this build.");
-  }
+  await waitUntilLive({ host, keyLocation, key, sitemapHash: current.sitemapHash });
   for (let offset = 0; offset < urls.length; offset += 10000) {
     const urlList = urls.slice(offset, offset + 10000);
     const status = await submitBatch({ host, key, keyLocation, urlList });
