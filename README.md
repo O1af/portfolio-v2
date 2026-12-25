@@ -13,7 +13,7 @@ Needs Node 22 and pnpm.
 ```bash
 pnpm install
 pnpm dev        # http://localhost:3000
-pnpm build      # prerenders every page into dist/
+pnpm build      # prerenders every page into .cloudflare/output/
 pnpm typecheck  # needs one build (or dev run) first, for the generated types
 pnpm test
 ```

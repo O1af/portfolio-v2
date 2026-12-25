@@ -10,9 +10,8 @@
     "serve": "vite preview",
     "typecheck": "tsc --noEmit",
     "test": "vitest run src && node --test scripts/*.test.mjs",
-    "deploy": "pnpm images:covers && pnpm seo:generate && pnpm run build && wrangler deploy",
+    "deploy": "pnpm images:covers && pnpm seo:generate && pnpm run build && cf deploy --prebuilt",
     "preview": "pnpm seo:generate && pnpm run build && vite preview",
-    "cf-typegen": "wrangler types",
     "prepare": "simple-git-hooks",
     "food:import": "node scripts/food-import.mjs",
     "food:edit": "node scripts/food-edit.mjs",
@@ -25,7 +24,6 @@
   },
   "dependencies": {
     "@base-ui/react": "^1.6.0",
-    "@cloudflare/vite-plugin": "~1.72.4",
     "@fontsource-variable/geist": "^5.3.0",
     "@fontsource-variable/geist-mono": "^5.3.0",
     "@stylexjs/stylex": "^0.19.2",
@@ -42,6 +40,7 @@
     "sonner": "^2.0.7"
   },
   "devDependencies": {
+    "@cloudflare/vite-plugin": "^2.2.3",
     "@content-collections/core": "^0.15.6",
     "@content-collections/mdx": "^0.2.2",
     "@content-collections/vite": "^0.3.2",
@@ -53,6 +52,7 @@
     "@types/react": "^19.2.17",
     "@types/react-dom": "^19.2.3",
     "@vitejs/plugin-react": "^6.4.0",
+    "cf": "^1.4.0",
     "jsdom": "^27.4.0",
     "satori": "^0.33.5",
     "sharp": "^0.35.5",

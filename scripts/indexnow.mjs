@@ -7,7 +7,8 @@ import { JSDOM } from "jsdom";
 const stateDir = ".indexnow";
 const currentPath = `${stateDir}/current.json`;
 const previousPath = `${stateDir}/previous.json`;
-const sitemapPath = "dist/client/sitemap.xml";
+const buildDir = ".cloudflare/output/v1/workers/default/assets";
+const sitemapPath = `${buildDir}/sitemap.xml`;
 // The fingerprints ship with the site, so the next deploy diffs against what is
 // actually live. CI caches expire after a week without use; the live site doesn't.
 const publishedPath = "indexnow.json";
@@ -85,15 +86,15 @@ async function prepare() {
   for (const url of sitemapUrls(xml, host)) {
     const pathname = decodeURIComponent(new URL(url).pathname);
     const filename = pathname === "/" ? "index.html" : `${pathname.slice(1)}.html`;
-    const html = await fs.readFile(path.join("dist/client", filename), "utf8");
+    const html = await fs.readFile(path.join(buildDir, filename), "utf8");
     pages[url] = pageFingerprint(html, url);
   }
-  const builtKey = await fs.readFile(`dist/client/${key}.txt`, "utf8");
+  const builtKey = await fs.readFile(`${buildDir}/${key}.txt`, "utf8");
   if (builtKey.trim() !== key) throw new Error("Key file is missing from the build.");
   const current = JSON.stringify({ version: 1, host, sitemapHash: digest(xml), pages });
   await fs.mkdir(stateDir, { recursive: true });
   await fs.writeFile(currentPath, current);
-  await fs.writeFile(path.join("dist/client", publishedPath), current);
+  await fs.writeFile(path.join(buildDir, publishedPath), current);
   await fs.rm(previousPath, { force: true });
   const live = await liveBaseline(host);
   if (live) await fs.writeFile(previousPath, JSON.stringify(live));
