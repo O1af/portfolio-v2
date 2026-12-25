@@ -31,8 +31,14 @@ category and explicit crawler product names in addition to the verified-bot
 flag. Earlier reports include crawler traffic. The checks apply only to
 analytics POSTs to `/d`. Crawlers can still read and index the site.
 
-The log reasons are `verified_bot`, `verified_category` and `crawler_product`.
-Each filtered request contributes once. A low bot score, IP network, browser,
+On December 25, 2026, the data-centre filter returned after being off since
+December 12. Without it, over half of sessions looked automated. It drops hits
+from cloud and hosting networks, so some people on a VPN are not counted.
+iCloud Private Relay and WARP are still counted. Totals from December 12 to 25
+include these bots.
+
+The log reasons are `verified_bot`, `verified_category`, `crawler_product` and
+`data_centre`. Each filtered request contributes once. A low bot score, browser,
 screen size, missing referrer or lack of engagement never excludes a visit
 by itself. Some automation can still resemble human traffic. No session replay.
 The Worker accepts the production site ID and approved event fields, strips

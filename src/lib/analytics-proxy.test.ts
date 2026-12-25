@@ -28,13 +28,27 @@ afterEach(() => {
 
 it.each([
   {},
-  { asn: 16509, asOrganization: "Hosting VPS" },
-  { asn: 15169, botManagement: { score: 1, verifiedBot: false } },
+  { asn: 13335, asOrganization: "Cloudflare, Inc." },
+  { asn: 7922, asOrganization: "Comcast", botManagement: { score: 1, verifiedBot: false } },
   { botManagement: { corporateProxy: true, score: 1 } },
-])("counts privacy browsers, VPNs and brief visits without an interaction %j", async cf => {
+])("counts privacy browsers, iCloud Relay and brief visits without an interaction %j", async cf => {
   const res = await send({ screen: "375x812" }, cf, { "user-agent": "Android", origin: "null" });
   expect(await res.json()).toEqual({ cache: "ok" });
   expect(upstream).toHaveBeenCalledOnce();
+});
+
+it.each([
+  { asn: 16509, asOrganization: "Amazon.com, Inc." },
+  { asn: 396982, asOrganization: "Google LLC" },
+  { asn: 64500, asOrganization: "Example Hosting Ltd" },
+  { asn: 64500, asOrganization: "Example Data Center" },
+])("excludes data-centre traffic from analytics only %j", async cf => {
+  expect(await (await send({}, cf)).json()).toEqual({});
+  expect(console.log).toHaveBeenCalledWith(expect.objectContaining({
+    outcome: "filtered", reason: "data_centre",
+  }));
+  expect(analyticsProxy(Object.assign(new Request(origin + "/food"), { cf }))).toBeUndefined();
+  expect(upstream).not.toHaveBeenCalled();
 });
 
 it("excludes confirmed bots from analytics only", async () => {
@@ -87,7 +101,7 @@ it.each([
   "",
 ])("keeps ambiguous browsers and lookalike names %s", async agent => {
   const res = await send({ referrer: "https://example.org/Googlebot/2.1" },
-    { verifiedBotCategory: "Other", asn: 15169, botManagement: { score: 1 } },
+    { verifiedBotCategory: "Other", asn: 7922, botManagement: { score: 1 } },
     { "user-agent": agent, "verifiedBotCategory": "Search Engine Crawler" });
   expect(await res.json()).toEqual({ cache: "ok" });
   expect(upstream).toHaveBeenCalledOnce();

@@ -31,6 +31,40 @@ function identifiesAsCrawler(agent: string) {
   });
 }
 
+// Scrapers run on cloud servers whatever browser and screen they claim; people browse
+// from home, mobile and office networks. ASNs, plus a name check for the long tail.
+// Deliberately not listed: the Cloudflare, Akamai CDN and Fastly networks that carry
+// iCloud Private Relay and WARP users.
+const hostingAsns = new Set([
+  16509, 14618, 8987, // Amazon
+  15169, 396982, 19527, // Google Cloud
+  8075, 8068, // Microsoft Azure
+  14061, // DigitalOcean
+  24940, 213230, // Hetzner
+  16276, // OVH
+  63949, // Akamai (Linode)
+  20473, // Vultr
+  31898, // Oracle Cloud
+  45102, 37963, // Alibaba
+  132203, 45090, // Tencent
+  51167, // Contabo
+  12876, // Scaleway
+  60781, 28753, // Leaseweb
+  9009, // M247
+  212238, 60068, // Datacamp / CDN77
+  8560, // IONOS
+  47583, // Hostinger
+  36352, // ColoCrossing
+  62240, // Clouvider
+  197540, // netcup
+  136907, // Huawei Cloud
+]);
+const hostingName = /hosting|data ?cent(er|re)|\bvps\b/i;
+
+function isDataCentre(cf?: IncomingRequestCfProperties) {
+  return hostingAsns.has(Number(cf?.asn)) || hostingName.test(String(cf?.asOrganization ?? ""));
+}
+
 // Build a fresh event. Never forward client-supplied identity, timestamps,
 // device overrides, arbitrary event data or untrusted forwarding headers.
 const schema = z.object({
@@ -90,6 +124,7 @@ async function collect(request: Request, url: URL, secret?: string) {
   if (identifiesAsCrawler(request.headers.get("user-agent") ?? "")) {
     return skip("crawler_product", "filtered");
   }
+  if (isDataCentre(cf)) return skip("data_centre", "filtered");
 
   const origin = request.headers.get("origin");
   if (origin && origin !== "null" && origin !== url.origin) return skip("origin");
