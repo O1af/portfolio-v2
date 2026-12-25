@@ -146,5 +146,5 @@ const foodGuides = defineCollection({
 });
 
 export default defineConfig({
-  collections: [posts, foodPlaces, foodGuides],
+  content: [posts, foodPlaces, foodGuides],
 });

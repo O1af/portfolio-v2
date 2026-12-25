@@ -3,7 +3,6 @@ import { defineConfig } from "vite";
 import { devtools } from "@tanstack/devtools-vite";
 import { tanstackStart } from "@tanstack/react-start/plugin/vite";
 import viteReact from "@vitejs/plugin-react";
-import viteTsConfigPaths from "vite-tsconfig-paths";
 import stylex from "@stylexjs/unplugin";
 import { cloudflare } from "@cloudflare/vite-plugin";
 
@@ -11,13 +10,10 @@ const config = defineConfig(({ mode }) => {
   const isTest = mode === "test" || process.env.VITEST === "true";
 
   return {
+    resolve: { tsconfigPaths: true },
     plugins: [
       devtools(),
       isTest ? null : cloudflare({ viteEnvironment: { name: "ssr" } }),
-      // this is the plugin that enables path aliases
-      viteTsConfigPaths({
-        projects: ["./tsconfig.json"],
-      }),
       stylex.vite({ devMode: isTest ? "off" : "full" }),
       tanstackStart({
         // Every page is rendered to HTML at build time (content only changes on
